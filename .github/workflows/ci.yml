@@ -1,0 +1,41 @@
+name: Verify Pauli-Weyl Quantum Ricci Curvature
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install sympy pytest
+
+      - name: Run AST-audited zero-float SymPy verifier
+        run: python scripts/verify_pauli_weyl_ricci.py
+
+      - name: Run pytest suite
+        run: pytest -v tests/test_pauli_weyl_ricci.py
+
+      - name: Install Lean 4.36.0 via elan
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+          $HOME/.elan/bin/elan toolchain install leanprover/lean4:v4.36.0
+
+      - name: Compile standalone Lean 4 formalization with -DwarningAsError=true
+        run: |
+          lean -DwarningAsError=true -o lean/PauliWeylQuantumRicci.olean lean/PauliWeylQuantumRicci.lean
+          LEAN_PATH=lean lean -DwarningAsError=true lean/AuditAxioms.lean

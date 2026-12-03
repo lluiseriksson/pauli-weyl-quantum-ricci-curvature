@@ -1,0 +1,34 @@
+import PauliWeylQuantumRicci
+
+#print axioms PauliWeylQuantumRicci.hyperbolic_coeff_pos
+#print axioms PauliWeylQuantumRicci.cusa_huygens_series_coeff_nonneg
+#print axioms PauliWeylQuantumRicci.bloch_phi1_nonneg
+#print axioms PauliWeylQuantumRicci.bloch_D0_six_square_identity
+#print axioms PauliWeylQuantumRicci.bloch_c1_nonneg
+#print axioms PauliWeylQuantumRicci.bloch_c2_nonneg
+#print axioms PauliWeylQuantumRicci.bloch_c3_nonneg
+#print axioms PauliWeylQuantumRicci.bloch_D0_nonneg
+#print axioms PauliWeylQuantumRicci.bloch_convex_combination_nonneg
+#print axioms PauliWeylQuantumRicci.ancilla_1q_B_minus_lam1_A_factor
+#print axioms PauliWeylQuantumRicci.ancilla_1q_pencil_det
+#print axioms PauliWeylQuantumRicci.ancilla_1q_null_vector_11
+#print axioms PauliWeylQuantumRicci.ancilla_1q_explicit_witness_identity
+#print axioms PauliWeylQuantumRicci.ancilla_1q_strict_drop
+#print axioms PauliWeylQuantumRicci.ancilla_1q_isotropic_10_over_3
+#print axioms PauliWeylQuantumRicci.ancilla_1q_w3_zero_exact
+#print axioms PauliWeylQuantumRicci.depolarizing_d_ratio_lt_one
+#print axioms PauliWeylQuantumRicci.depolarizing_d_ratio_identity
+#print axioms PauliWeylQuantumRicci.depolarizing_d_sandwich
+#print axioms PauliWeylQuantumRicci.depolarizing_d_exact_values
+#print axioms PauliWeylQuantumRicci.k4_x2_sos_identity
+#print axioms PauliWeylQuantumRicci.k4_x2_sos_nonneg
+#print axioms PauliWeylQuantumRicci.k4_A1_factor
+#print axioms PauliWeylQuantumRicci.k4_Lu1_pos
+#print axioms PauliWeylQuantumRicci.k4_Lu2_pos_on_unit
+#print axioms PauliWeylQuantumRicci.k4_schur_quartic_bernstein
+#print axioms PauliWeylQuantumRicci.k4_schur_quartic_pos
+#print axioms PauliWeylQuantumRicci.k4_quadruple_chain_rationals
+#print axioms PauliWeylQuantumRicci.k4_em_strictly_lt_4_witness
+#print axioms PauliWeylQuantumRicci.bochner_4cycle_identity
+#print axioms PauliWeylQuantumRicci.one_local_n_qudit_cmlsi_bounds
+#print axioms PauliWeylQuantumRicci.symplectic_q_schemes_cmlsi_lb
