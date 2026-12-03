@@ -1,7 +1,8 @@
 /-
   PauliWeylQuantumRicci.lean
-  Standalone Lean 4.36.0 constructive formalization (zero Mathlib, zero sorry,
-  zero Classical.choice, zero Lean.ofReduceBool, zero Lean.trustCompiler) for:
+  Standalone Lean 4.36.0 formalization (zero Mathlib, zero sorryAx,
+  zero Lean.ofReduceBool, zero Lean.trustCompiler; standard Lean 4 core axioms
+  [propext, Classical.choice, Quot.sound]) for:
 
     "Exact Dual Transference, Non-Commutative Entropic Curvature Drop, and
      Dimension-Free Complete MLSI for Pauli and Weyl-Heisenberg Quantum
@@ -515,8 +516,10 @@ theorem k4_em_strictly_lt_4_witness (p q : Int) (hpq : q ≤ p) (hq : 0 < q) :
 /-! ## Block 6: Non-Commutative Bochner 4-Cycle Identity & Dimension-Free CMLSI (Theorem 4) -/
 
 /-- Theorem 30 (Exact Non-Commutative Commuting 4-Cycle Cancellation Identity):
-    For any Hilbert-Schmidt inner products `u1u = ⟨U, Ω1 U⟩`, `u1v = ⟨U, Ω1 V⟩ = ⟨V, Ω1 U⟩`,
-    `v1v = ⟨V, Ω1 V⟩`, and `u2u = ⟨U, Ω2 U⟩`, `u2v = ⟨U, Ω2 V⟩`, `v2v = ⟨V, Ω2 V⟩`,
+    For any real parts of Hilbert-Schmidt inner products
+    `u1u = ⟨U, Ω1 U⟩`, `u1v = Re⟨U, Ω1 V⟩ = Re⟨V, Ω1 U⟩`, `v1v = ⟨V, Ω1 V⟩`,
+    and `u2u = ⟨U, Ω2 U⟩`, `u2v = Re⟨U, Ω2 V⟩ = Re⟨V, Ω2 U⟩`, `v2v = ⟨V, Ω2 V⟩`
+    (using self-adjointness of `Ω1, Ω2` on `(M_m(ℂ), ⟨·,·⟩_HS)`),
     the sum of the Dirichlet and Lieb-concavity Fréchet terms on a commuting 4-cycle
     equals `(1/2)(⟨U - V, Ω1(U - V)⟩ + ⟨U - V, Ω2(U - V)⟩)` (cleared by `× 2`). -/
 theorem bochner_4cycle_identity (u1u u1v v1v u2u u2v v2v : Int) :

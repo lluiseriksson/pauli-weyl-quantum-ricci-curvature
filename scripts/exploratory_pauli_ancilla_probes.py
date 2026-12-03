@@ -101,7 +101,9 @@ def probe_1q_ancilla_convergence() -> None:
             dOmY = d_omega_apply(evals, U, Lrho, Y)
             A_val += 0.5 * np.real(np.trace(Y.conj().T @ OmY))
             B_val += -0.5 * np.real(np.trace(LY.conj().T @ OmY)) + 0.25 * np.real(np.trace(Y.conj().T @ dOmY))
-        print(f"  p={p:.4f}, eps={eps:.0e}: B/A = {B_val / A_val:.8f} (limit 10/3 = {10.0/3.0:.8f})")
+        lim_p = 4.0 + (4.0 - 8.0 * p) / (2.0 + 4.0 * p)
+        gap_scaled = (B_val / A_val - lim_p) * np.log(1.0 / eps)
+        print(f"  p={p:.4f}, eps={eps:.0e}: B/A = {B_val / A_val:.8f} (eps->0 lim(p)={lim_p:.6f}, (B/A - lim)*ln(1/eps)={gap_scaled:.3f})")
 
 
 def probe_classical_kn_em() -> None:

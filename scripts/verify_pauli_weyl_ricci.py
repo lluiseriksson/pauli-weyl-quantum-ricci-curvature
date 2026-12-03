@@ -152,6 +152,29 @@ def verify_theorem_1_dual_transference() -> dict:
             rhs_u += ws * (dX[add_f2_2(u, s)] - dX[u])
         assert sp.simplify(dLX[u] - rhs_u) == sp.zeros(2, 2)
 
+    # Verify exact Step 1 unitary-cancellation identity for two-point Omega(rho_u, rho_{u+s}):
+    # nabla_s(Delta_WH(X))(u) = W_u^* [W_s^*, X] W_s W_u, and for arbitrary symbolic 2x2 matrices R_a, R_b
+    # (representing rho^{1-t} and rho^t):
+    # tr((nabla_s dX(u))^* (W_u^* R_a W_u) (nabla_s dX(u)) (W_{u+s}^* R_b W_{u+s}))
+    #   == tr([W_s^*, X]^* R_a [W_s^*, X] R_b) !
+    ra00, ra01, ra10, ra11 = sp.symbols("ra00 ra01 ra10 ra11")
+    rb00, rb01, rb10, rb11 = sp.symbols("rb00 rb01 rb10 rb11")
+    Ra = sp.Matrix([[ra00, ra01], [ra10, ra11]])
+    Rb = sp.Matrix([[rb00, rb01], [rb10, rb11]])
+    for u in elems_1q:
+        for s in weights_1q:
+            grad_us = sp.expand(dX[add_f2_2(u, s)] - dX[u])
+            comm_s = sp.expand(P1[s].H * X - X * P1[s].H)
+            assert sp.simplify(grad_us - P1[u].H * comm_s * P1[s] * P1[u]) == sp.zeros(2, 2)
+            # Check exact trace equality (using transpose-free symbolic adjoint X_adj = Y for real/complex generality)
+            grad_us_adj = sp.expand(dY[add_f2_2(u, s)] - dY[u])
+            comm_s_adj = sp.expand(Y * P1[s] - P1[s] * Y)
+            Ra_u = P1[u].H * Ra * P1[u]
+            Rb_us = P1[add_f2_2(u, s)].H * Rb * P1[add_f2_2(u, s)]
+            tr_lhs = sp.expand((grad_us_adj * Ra_u * grad_us * Rb_us).trace())
+            tr_rhs = sp.expand((comm_s_adj * Ra * comm_s * Rb).trace())
+            assert sp.simplify(tr_lhs - tr_rhs) == 0
+
     # Bell-basis maximal abelian embedding iota_Bell: l^infty(F_2^2) -> M_2 x M_2
     Omega0 = sp.Matrix([1, 0, 0, 1])  # unnormalized; divide projector by 2
     bell_proj: dict[tuple[int, int], sp.Matrix] = {}
@@ -651,21 +674,39 @@ def verify_sigma_bijection(S_list: list[tuple[int, ...]], q: int) -> dict:
 
 
 def verify_theorem_4_lieb_bochner() -> dict:
-    # 1. Exact non-commutative 4-cycle quadratic-form identity on symbolic 2x2 Hermitian matrices U, V
-    # and symbolic positive self-adjoint superoperators represented by symmetric 4x4 Gram matrices G1, G2
-    u0, u1, u2, u3 = sp.symbols("u0 u1 u2 u3")
-    v0, v1, v2, v3 = sp.symbols("v0 v1 v2 v3")
-    U = sp.Matrix([u0, u1, u2, u3])
-    V = sp.Matrix([v0, v1, v2, v3])
-    # General 4x4 symmetric matrices G1, G2 representing <., Omega_1(.)>_HS and <., Omega_2(.)>_HS
-    G1 = sp.Matrix(4, 4, lambda i, j: sp.Symbol(f"g1_{min(i,j)}{max(i,j)}"))
-    G2 = sp.Matrix(4, 4, lambda i, j: sp.Symbol(f"g2_{min(i,j)}{max(i,j)}"))
+    # 1. Exact non-commutative 4-cycle quadratic-form identity on symbolic complex 2x2 vectors U, V
+    # and general complex Hermitian 4x4 Gram matrices G1, G2 representing <., Omega_1(.)>_HS, <., Omega_2(.)>_HS
+    # (note Re<U, G V> = (1/2)(U^* G V + V^* G U) because G is Hermitian!).
+    ur = sp.symbols("ur0:4", real=True)
+    ui = sp.symbols("ui0:4", real=True)
+    vr = sp.symbols("vr0:4", real=True)
+    vi = sp.symbols("vi0:4", real=True)
+    U = sp.Matrix([ur[k] + sp.I * ui[k] for k in range(4)])
+    V = sp.Matrix([vr[k] + sp.I * vi[k] for k in range(4)])
+
+    def sym_hermitian(prefix: str) -> sp.Matrix:
+        M = sp.zeros(4, 4)
+        for i in range(4):
+            M[i, i] = sp.Symbol(f"{prefix}r_{i}{i}", real=True)
+            for j in range(i + 1, 4):
+                re = sp.Symbol(f"{prefix}r_{i}{j}", real=True)
+                im = sp.Symbol(f"{prefix}i_{i}{j}", real=True)
+                M[i, j] = re + sp.I * im
+                M[j, i] = re - sp.I * im
+        return M
+
+    G1 = sym_hermitian("g1")
+    G2 = sym_hermitian("g2")
+
+    def re_ip(A: sp.Matrix, G: sp.Matrix, B: sp.Matrix) -> sp.Expr:
+        return sp.Rational(1, 2) * ((A.H * G * B)[0] + (B.H * G * A)[0])
+
     lhs_4cyc = (
-        (U.T * G1 * (U - V))[0]
-        + (V.T * G2 * (V - U))[0]
-        + sp.Rational(1, 2) * ((U.T * (G2 - G1) * U)[0] + (V.T * (G1 - G2) * V)[0])
+        re_ip(U, G1, U - V)
+        + re_ip(V, G2, V - U)
+        + sp.Rational(1, 2) * (re_ip(U, G2 - G1, U) + re_ip(V, G1 - G2, V))
     )
-    rhs_4cyc = sp.Rational(1, 2) * (((U - V).T * G1 * (U - V))[0] + ((U - V).T * G2 * (U - V))[0])
+    rhs_4cyc = sp.Rational(1, 2) * (re_ip(U - V, G1, U - V) + re_ip(U - V, G2, U - V))
     assert sp.expand(lhs_4cyc - rhs_4cyc) == 0
 
     # 2. Verify exact sigma_s bijections across all key Pauli / Weyl-Heisenberg families

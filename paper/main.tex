@@ -63,29 +63,29 @@
 \maketitle
 
 \begin{abstract}
-We establish four structural theorems governing the complete (ancilla-stabilized) Carlen--Maas entropic Ricci curvature $\kappa_{\CM}^{\cb}$, the complete modified logarithmic Sobolev constant $\alpha_{\CMLSI}$, and the complete Bakry--\'Emery curvature $\kappa_{\BE}^{\cb}$ of symmetric Pauli and Weyl--Heisenberg quantum Markov semigroups (QMS) $\mathcal{L}_S(X) = \sum_{s \in S} w_s (W_s^* X W_s - X)$ on $M_{q^n}(\C)$ ($S = -S \subset \F_q^{2n}\setminus\{0\}$, $w_s = w_{-s} > 0$). First (\textbf{Exact Dual Transference}), the Weyl comultiplication $\Delta_{\WH}$ and the Bell-basis maximal abelian embedding $\iota_{\mathrm{Bell}}$ intertwine $\mathcal{L}_S$ and its classical phase-space Cayley graph $G_S = \Cay(\F_q^{2n}, S, w)$ via trace-preserving unital $*$-homomorphisms, proving the exact identities $\kappa_{\CM}^{\cb}(\mathcal{L}_S) = \kappa_{\CM}^{\cb}(G_S) \le \kappa_{\EM}(G_S)$, $\alpha_{\CMLSI}(\mathcal{L}_S) = \alpha_{\CMLSI}(G_S)$, and $\kappa_{\BE}^{\cb}(\mathcal{L}_S) = \kappa_{\BE}^{\cb}(G_S)$. Second (\textbf{1-Qubit Ancilla Curvature-Drop Dichotomy}), for every ergodic 1-qubit Pauli semigroup $\mathcal{L}_w$ ($w_1 \ge w_2 > 0$, $w_3 \ge 0$, spectral gap $\lambda_1 = 2(w_2+w_3)$), we prove that the no-ancilla curvature is universally Lichnerowicz-sharp, $\kappa_{\CM}(\mathcal{L}_w) = \lambda_1$ (via a hyperbolic power-series positivity lemma and an exact 6-square Sum-of-Squares decomposition on the 3D Bloch ball), whereas coupling to a 2-level ancilla strictly lowers curvature if and only if all three Pauli jump rates are active: $\kappa_{\CM}^{\cb}(\mathcal{L}_w) < \kappa_{\CM}(\mathcal{L}_w) \iff w_3 > 0$, witnessed by a universal $2\times 2$ pencil determinant $\det(M_B - \lambda_1 M_A) = -16\,w_2^2 w_3^2$. Third (\textbf{Universal Depolarizing Upper Bound and Analytical $K_4$ Separation}), for every $d$-dimensional depolarizing semigroup $\mathcal{L}_{\dep,d}$ ($d \ge 2$) we prove $\kappa_{\CM}^{\cb}(\mathcal{L}_{\dep,d})/\lambda_1 \le \frac{d+3}{2(d+1)} = \frac{1}{2} + \frac{1}{d+1}$; at $d = 2$ ($K_4$), combining the hyperbolic Cusa--Huygens inequality with a Schur-complement Bernstein quartic yields the first completely analytical, machine-checked strict separation between classical Erbar--Maas and complete Carlen--Maas curvature on a finite Markov chain:
+We establish four structural theorems governing the complete (ancilla-stabilized) Carlen--Maas entropic Ricci curvature $\kappa_{\CM}^{\cb}$, the complete modified logarithmic Sobolev constant $\alpha_{\CMLSI}$, and the complete Bakry--\'Emery curvature $\kappa_{\BE}^{\cb}$ of symmetric Pauli and Weyl--Heisenberg quantum Markov semigroups (QMS) $\mathcal{L}_S(X) = \sum_{s \in S} w_s (W_s^* X W_s - X)$ on $M_d(\C)$ ($d \ge 2$, indexed by a finite abelian phase-space group $\Gamma$ of order $d^2$, $S = -S \subset \Gamma\setminus\{0\}$, $w_s = w_{-s} > 0$). First (\textbf{Exact Dual Transference}), pairing the Weyl comultiplication $\Delta_{\WH}$ with the Bell-basis maximal abelian embedding $\iota_{\mathrm{Bell}}$ yields exact two-way identities between $\mathcal{L}_S$ and its classical phase-space Cayley graph $G_S = \Cay(\Gamma, S, w)$: $\kappa_{\CM}^{\cb}(\mathcal{L}_S) = \kappa_{\CM}^{\cb}(G_S) \le \kappa_{\EM}(G_S)$, $\alpha_{\CMLSI}(\mathcal{L}_S) = \alpha_{\CMLSI}(G_S)$, and $\kappa_{\BE}^{\cb}(\mathcal{L}_S) = \kappa_{\BE}^{\cb}(G_S)$. Second (\textbf{1-Qubit Ancilla Curvature-Drop Dichotomy}), for every ergodic 1-qubit Pauli semigroup $\mathcal{L}_w$ (ordered WLOG as $w_1 \ge w_2 \ge w_3 \ge 0$ with $w_2 > 0$, spectral gap $\lambda_1 = 2(w_2+w_3)$), we prove that the no-ancilla curvature is universally Lichnerowicz-sharp, $\kappa_{\CM}(\mathcal{L}_w) = \lambda_1$ (via a hyperbolic power-series positivity lemma and an exact 6-square Sum-of-Squares decomposition on the 3D Bloch ball), whereas coupling to a 2-level ancilla strictly lowers curvature if and only if all three Pauli jump rates are active: $\kappa_{\CM}^{\cb}(\mathcal{L}_w) < \kappa_{\CM}(\mathcal{L}_w) \iff w_3 > 0$, witnessed by a universal $2\times 2$ pencil determinant $\det(M_B - \lambda_1 M_A) = -16\,w_2^2 w_3^2$. Third (\textbf{Universal Depolarizing Upper Bound and Analytical $K_4$ Separation}), for every integer $d \ge 2$ the $d$-dimensional depolarizing semigroup $\mathcal{L}_{\dep,d}$ satisfies $\kappa_{\CM}^{\cb}(\mathcal{L}_{\dep,d})/\lambda_1 = \kappa_{\CM}^{\cb}(K_{d^2})/d^2 \le \frac{d+3}{2(d+1)} = \frac{1}{2} + \frac{1}{d+1}$; at $d = 2$ ($K_4$), combining the hyperbolic Cusa--Huygens inequality with a Schur-complement Bernstein quartic yields an explicit, completely analytical, machine-checked strict separation between classical Erbar--Maas and complete Carlen--Maas curvature on a finite Markov chain:
 \[
 3 \;\le\; \kappa_{\CM}^{\cb}(\mathcal{L}_{\dep,2}) \;=\; \kappa_{\CM}^{\cb}(K_4) \;\le\; \frac{10}{3} \;<\; \frac{58}{17} \;\le\; \kappa_{\EM}(K_4) \;<\; 4 \;=\; \kappa_{\CM}(\mathcal{L}_{\dep,2}) \;=\; \lambda_1.
 \]
-Fourth (\textbf{Non-Commutative Lieb-Concavity Bochner Lift}), lifting the $\sigma_s$-bijection Bochner decomposition via Lieb's Concavity Theorem (1973) for the operator logarithmic mean resolves Open Problem~3 of our companion study of $q$-deformed association schemes: whenever $\{s\}\cup T_s = \{-s\}\cup T_{-s}$ (which holds automatically for every $n$-qubit Pauli QMS, $d$-dimensional depolarizing channels, $1$-local $n$-qudit noise, and symplectic $q$-deformed matrix-space channels $\Bil_q, \Alt_q, \Her_{q^2}$), we obtain unconditional lower bounds $\kappa_{\CM}^{\cb}(\mathcal{L}_S) \ge 2 + a_1(S)/2$ and $\alpha_{\CMLSI}(\mathcal{L}_S) \ge 4 + a_1(S)$. In particular, $\kappa_{\CM}^{\cb}(\mathcal{L}_{\dep,d})/\lambda_1 \in [\frac{1}{2} + \frac{1}{d^2}, \frac{1}{2} + \frac{1}{d+1}]$, and $1$-local $n$-qubit Pauli noise satisfies dimension-free $3 \le \kappa_{\CM}^{\cb} \le \frac{10}{3}$ and $\alpha_{\CMLSI} \ge 6$ for all $n \ge 1$. All algebraic identities, SOS decompositions, Bernstein positivity certificates, and rational chains are formally verified in 32 standalone Lean~4.36.0 theorems and an AST-audited zero-float SymPy suite.
+Fourth (\textbf{Non-Commutative Lieb-Concavity Bochner Lift}), lifting the $\sigma_s$-bijection Bochner decomposition via Lieb's Concavity Theorem (1973) for the operator logarithmic mean resolves Open Problem~3 of our companion study of $q$-deformed association schemes: whenever $\{s\}\cup T_s = \{-s\}\cup T_{-s}$ in $\Gamma$ (which holds automatically for every $n$-qubit Pauli QMS, $d$-dimensional depolarizing channels for all $d \ge 2$, unit-weight $1$-local $n$-qudit depolarizing noise, and symplectic $q$-deformed matrix-space channels $\Bil_q, \Alt_q, \Her_{q^2}$), we obtain unconditional lower bounds $\kappa_{\CM}^{\cb}(\mathcal{L}_S) \ge 2 + a_1(S)/2$ and $\alpha_{\CMLSI}(\mathcal{L}_S) \ge 4 + a_1(S)$. In particular, $\kappa_{\CM}^{\cb}(\mathcal{L}_{\dep,d})/\lambda_1 \in [\frac{1}{2} + \frac{1}{d^2}, \frac{1}{2} + \frac{1}{d+1}]$ for all $d \ge 2$, and unit-weight $1$-local $n$-qubit depolarizing Pauli noise satisfies dimension-free $3 \le \kappa_{\CM}^{\cb} \le \frac{10}{3}$ and $\alpha_{\CMLSI} \ge 6$ for all $n \ge 1$. All algebraic identities, SOS decompositions, Bernstein positivity certificates, and rational chains are formally verified in 32 standalone Lean~4.36.0 theorems and an AST-audited zero-float SymPy suite.
 \end{abstract}
 
 \section{Introduction}
 
 Non-commutative entropic Ricci curvature, introduced by Carlen and Maas \cite{CarlenMaas2017,CarlenMaas2020} as the quantum counterpart to the discrete Erbar--Maas gradient-flow curvature \cite{ErbarMaas2012,Mielke2013}, provides a geometric mechanism for proving exponential decay of quantum relative entropy via the modified logarithmic Sobolev inequality (MLSI) \cite{DattaRouze2020}. In quantum information theory, however, tensorization of entropy decay across composite systems requires \emph{complete} curvature bounds $\kappa_{\CM}^{\cb}(\mathcal{L}) := \inf_{m \ge 1} \kappa_{\CM}(\mathcal{L} \otimes \id_{M_m})$, which yield the \emph{complete} modified logarithmic Sobolev constant $\alpha_{\CMLSI}(\mathcal{L}) \ge 2\kappa_{\CM}^{\cb}(\mathcal{L})$ \cite{GaoRouze2022,WirthZhang2023}.
 
-A central open question in non-commutative geometry and quantum functional inequalities is how coupling a Markov semigroup—classical or quantum—to a passive matrix ancilla $M_m$ alters its entropic curvature. Recent intertwining techniques of Wirth and Zhang \cite{WirthZhang2023} and M\"unch, Wirth, and Zhang \cite{MunchWirthZhang2024} obtain complete curvature bounds for classical graphs, dephasing channels, commuting jump operators, and special symmetric channels, yet leave wide open:
+A central open question in non-commutative geometry and quantum functional inequalities is how coupling a Markov semigroup—classical or quantum—to a passive matrix ancilla $M_m$ alters its entropic curvature. One-way group transference via comultiplication for complete MLSI and decoherence times of group-type QMS has been developed by Gao, Junge, and LaRacuente \cite{GaoJungeLaRacuente2020}, Bardet et al.\ \cite{BardetEtAl2021}, and Brannan, Gao, and Junge \cite{BrannanGaoJunge2022}, while intertwining curvature methods of Wirth and Zhang \cite{WirthZhang2023} and M\"unch, Wirth, and Zhang \cite{MunchWirthZhang2024} establish complete curvature bounds for classical graphs, dephasing channels, commuting jump operators, and isotropic depolarizing channels. Yet three concrete questions remain open:
 \begin{enumerate}[label=(\roman*),nosep]
-    \item exact transference between general \emph{non-commuting} Pauli / Weyl--Heisenberg QMS on $M_{q^n}(\C)$ and their phase-space Cayley graphs on $\F_q^{2n}$;
-    \item an exact characterization of when ancilla stabilization strictly drops entropic curvature ($\kappa_{\CM}^{\cb} < \kappa_{\CM}$), and whether even a \emph{purely classical} finite Markov chain can satisfy $\kappa_{\CM}^{\cb}(G) < \kappa_{\EM}(G)$;
+    \item exact \emph{two-way} transference between general \emph{non-commuting} Pauli / Weyl--Heisenberg QMS on $M_d(\C)$ and their phase-space Cayley graphs on $\Gamma$, enabling quantum witnesses to upper-bound classical graphs;
+    \item an exact characterization of when ancilla stabilization strictly drops entropic curvature ($\kappa_{\CM}^{\cb} < \kappa_{\CM}$) across anisotropic Pauli channels, and an explicit analytical proof that even a \emph{purely classical} finite Markov chain can satisfy $\kappa_{\CM}^{\cb}(G) < \kappa_{\EM}(G)$;
     \item non-commutative Lieb-concavity lifts of the $\sigma_s$-bijection Bochner theorem for $q$-deformed matrix-space schemes ($\Bil_q, \Alt_q, \Her_{q^2}$) raised as Open Problem~3 in our companion work \cite{Eriksson2026QDeformed}.
 \end{enumerate}
 
-In this paper we resolve all three questions simultaneously by synthesizing algebraic duality for the finite Weyl--Heisenberg group, exact Sum-of-Squares (SOS) and Bernstein-polynomial optimization, and Lieb's joint operator concavity theorem \cite{Lieb1973}.
+In this paper we address all three questions by synthesizing two-way algebraic duality for the finite Weyl--Heisenberg group, exact Sum-of-Squares (SOS) and Bernstein-polynomial optimization, and Lieb's joint operator concavity theorem \cite{Lieb1973}.
 
 \subsection{Summary of Main Results}
 
-Table~\ref{tab:summary} summarizes our four main theorems and their verification coverage. Throughout, $\mathcal{L}_S(X) = \sum_{s \in S} w_s(W_s^* X W_s - X)$ acts on $M_{q^n}(\C)$ with normalized trace $\tau = q^{-n}\tr$, $S = -S \subset \F_q^{2n}\setminus\{0\}$, $w_s = w_{-s} > 0$, and $G_S = \Cay(\F_q^{2n}, S, w)$ denotes the classical phase-space Cayley graph with generator $(\Delta_{G_S} f)(u) = \sum_{s \in S} w_s(f(u+s) - f(u))$.
+Table~\ref{tab:summary} summarizes our four main theorems and their verification coverage. Throughout, $\Gamma$ is a finite abelian phase-space group of order $d^2$ ($d \ge 2$, either $\Z_d^2$, $\prod_{j=1}^n \Z_{d_j}^2$, or $\F_q^{2n}$ for $d = q^n$), $\mathcal{L}_S(X) = \sum_{s \in S} w_s(W_s^* X W_s - X)$ acts on $M_d(\C)$ with normalized trace $\tau = d^{-1}\tr$, $S = -S \subset \Gamma\setminus\{0\}$, $w_s = w_{-s} > 0$, and $G_S = \Cay(\Gamma, S, w)$ denotes the classical phase-space Cayley graph with generator $(\Delta_{G_S} f)(u) = \sum_{s \in S} w_s(f(u+s) - f(u))$.
 
 \begin{table}[htbp]
 \centering
@@ -98,11 +98,11 @@ Table~\ref{tab:summary} summarizes our four main theorems and their verification
 \textbf{Result} & \textbf{Exact Statement} & \textbf{Machine Verification} \\
 \midrule
 \textbf{Theorem~\ref{thm:transference}} \newline (Dual Transference) &
-$\kappa_{\CM}^{\cb}(\mathcal{L}_S) = \kappa_{\CM}^{\cb}(G_S) \le \kappa_{\EM}(G_S)$, $\alpha_{\CMLSI}(\mathcal{L}_S) = \alpha_{\CMLSI}(G_S)$, and $\kappa_{\BE}^{\cb}(\mathcal{L}_S) = \kappa_{\BE}^{\cb}(G_S)$ for all symmetric Pauli / Weyl--Heisenberg QMS. &
-Exact $\Q[i,\omega]$ SymPy intertwining on 1-qubit, 2-qubit, and 1-qutrit ($q=3$ cyclotomic). \\
+$\kappa_{\CM}^{\cb}(\mathcal{L}_S) = \kappa_{\CM}^{\cb}(G_S) \le \kappa_{\EM}(G_S)$, $\alpha_{\CMLSI}(\mathcal{L}_S) = \alpha_{\CMLSI}(G_S)$, and $\kappa_{\BE}^{\cb}(\mathcal{L}_S) = \kappa_{\BE}^{\cb}(G_S)$ for all symmetric Pauli / Weyl--Heisenberg QMS on $M_d(\C)$ ($d \ge 2$). &
+Exact $\Q[i,\omega]$ SymPy intertwining \& two-point $\Omega$ cancellation on 1-qubit, 2-qubit, and 1-qutrit ($q=3$). \\
 \midrule
 \textbf{Theorem~\ref{thm:1q-dichotomy}} \newline (1-Qubit Dichotomy) &
-For every ergodic 1-qubit Pauli QMS ($w_1 \ge w_2 > 0$, $w_3 \ge 0$, $\lambda_1 = 2(w_2+w_3)$): $\kappa_{\CM}(\mathcal{L}_w) = \lambda_1$ unconditionally, and $\kappa_{\CM}^{\cb}(\mathcal{L}_w) < \kappa_{\CM}(\mathcal{L}_w) \iff w_3 > 0$, with $\det(M_B - \lambda_1 M_A) = -16 w_2^2 w_3^2$. &
+For every ergodic 1-qubit Pauli QMS (WLOG $w_1 \ge w_2 \ge w_3 \ge 0$, $w_2 > 0$, $\lambda_1 = 2(w_2+w_3)$): $\kappa_{\CM}(\mathcal{L}_w) = \lambda_1$ unconditionally, and $\kappa_{\CM}^{\cb}(\mathcal{L}_w) < \kappa_{\CM}(\mathcal{L}_w) \iff w_3 > 0$, with $\det(M_B - \lambda_1 M_A) = -16 w_2^2 w_3^2$. &
 Lean~4 Thms.~1, 3--16 (hyperbolic series, 6-square Bloch SOS, witness); zero-float SymPy. \\
 \midrule
 \textbf{Theorem~\ref{thm:dep-k4}} \newline (Depolarizing \& $K_4$) &
@@ -110,8 +110,8 @@ For all $d \ge 2$: $\frac{1}{2}+\frac{1}{d^2} \le \frac{\kappa_{\CM}^{\cb}(\math
 Lean~4 Thms.~2, 17--29 (Cusa--Huygens, Bernstein quartic $Q(t)$, rational chain); SymPy $d=2,3,4$. \\
 \midrule
 \textbf{Theorem~\ref{thm:lieb-bochner}} \newline (Lieb-Bochner Lift) &
-For unit-weight $S = -S \subset \F_q^{2n}\setminus\{0\}$ with $\{s\}\cup T_s = \{-s\}\cup T_{-s}$: $\kappa_{\CM}^{\cb}(\mathcal{L}_S) \ge 2 + a_1(S)/2$ and $\alpha_{\CMLSI}(\mathcal{L}_S) \ge 4 + a_1(S)$. Gives dimension-free $\alpha_{\CMLSI} \ge q^2+2$ for $1$-local $n$-qudit noise and solves Open Problem~3 of \cite{Eriksson2026QDeformed}. &
-Lean~4 Thms.~30--32 (4-cycle Gram identity, bounds); SymPy $\sigma_s$ bijections on 7 families incl.\ $\Bil_2(2,2), \Alt_2(4)$. \\
+For unit-weight $S = -S \subset \Gamma\setminus\{0\}$ with $\{s\}\cup T_s = \{-s\}\cup T_{-s}$: $\kappa_{\CM}^{\cb}(\mathcal{L}_S) \ge 2 + a_1(S)/2$ and $\alpha_{\CMLSI}(\mathcal{L}_S) \ge 4 + a_1(S)$. Gives dimension-free $\alpha_{\CMLSI} \ge q^2+2$ for unit-weight $1$-local $n$-qudit depolarizing noise and solves Open Problem~3 of \cite{Eriksson2026QDeformed}. &
+Lean~4 Thms.~30--32 (4-cycle Gram identity, bounds); SymPy complex Hermitian 4-cycle \& $\sigma_s$ bijections on 7 families. \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -158,25 +158,21 @@ Along the heat flow $\dot{\rho}_t = \mathcal{L}\rho_t$, $\frac{d}{dt} D(\rho_t \
 \begin{equation}\label{eq:cmlsi-from-kappa}
 \alpha_{\CMLSI}(\mathcal{L}) \;\ge\; 2\,\kappa_{\CM}^{\cb}(\mathcal{L}).
 \end{equation}
-For the canonical 2-point graph $K_2$ with unit weight ($\Delta_{K_2} = \begin{psmallmatrix}-1 & 1\\ 1 & -1\end{psmallmatrix}$, spectral gap $\lambda_1 = 2$), this gives $\kappa_{\EM}(K_2) = 2$ and $\alpha_{\MLSI}(K_2) = 4 = 2\lambda_1$. Moreover, evaluating $\mathcal{B}_{\mathcal{L}}/\mathcal{A}_{\mathcal{L}}$ at the tracial state $\rho = I$ yields the universal Lichnerowicz upper bound $\kappa_{\CM}^{\cb}(\mathcal{L}) \le \kappa_{\CM}(\mathcal{L}) \le \lambda_1(\mathcal{L})$ whenever $\mathcal{L}$ is primitive.
+For the canonical 2-point graph $K_2$ with unit weight ($\Delta_{K_2} = \begin{psmallmatrix}-1 & 1\\ 1 & -1\end{psmallmatrix}$, spectral gap $\lambda_1 = 2$, invariant state $\mathbf{1} = (1,1)$ under $\tau(f) = \frac{1}{2}(f_1+f_2)$), \eqref{eq:Kn-exact} at $n = 2$ gives $\mathcal{B}_{K_2}/\mathcal{A}_{K_2} = 1 + \frac{\theta(p, 1-p)}{2p(1-p)} \ge 2$ (using $\theta(a,b) \ge \frac{2ab}{a+b}$, with equality at $p = \frac{1}{2}$), so $\kappa_{\EM}(K_2) = 2$ \cite{ErbarMaas2012,Mielke2013}; expanding $\rho = (1+\delta, 1-\delta)$ yields $D(\rho\|\mathbf{1}) = \frac{1}{2}\delta^2 + O(\delta^4)$ and $I(\rho) = 2\delta^2 + O(\delta^4)$, confirming $\alpha_{\MLSI}(K_2) = 4 = 2\lambda_1 = 2\kappa_{\EM}(K_2)$ under our normalization. Moreover, evaluating $\mathcal{B}_{\mathcal{L}}/\mathcal{A}_{\mathcal{L}}$ at the tracial state $\rho = I$ yields the universal Lichnerowicz upper bound $\kappa_{\CM}^{\cb}(\mathcal{L}) \le \kappa_{\CM}(\mathcal{L}) \le \lambda_1(\mathcal{L})$ whenever $\mathcal{L}$ is primitive.
 \end{remark}
 
-\subsection{Weyl--Heisenberg Operators over $\F_q^{2n}$}
+\subsection{Weyl--Heisenberg Operators over Finite Abelian Phase Spaces}
 
-Let $q = p^r$ be a prime power, let $\chi : \F_q \to \C^\times$ be a fixed nontrivial additive character (for prime $q$, $\chi(x) = e^{2\pi i x/q}$), and let $\{|x\rangle : x \in \F_q^n\}$ be the computational basis of $\C^{q^n}$. For $u = (a, b) \in \F_q^n \times \F_q^n = \F_q^{2n}$, define the discrete Weyl--Heisenberg unitary $W_u := X^a Z^b \in U(q^n)$, where
-\[
-(X^a |x\rangle) := |x + a\rangle, \qquad (Z^b |x\rangle) := \chi(b \cdot x)\,|x\rangle.
-\]
-These unitaries satisfy the exact projective group law and Hilbert--Schmidt orthogonality:
+Let $d \ge 2$ be any integer. On $\C^d$ with computational basis $\{|x\rangle : x \in \Z_d\}$ and primitive root of unity $\omega_d := e^{2\pi i/d}$, the discrete clock-and-shift Weyl--Heisenberg unitaries indexed by $\Gamma_d := \Z_d \times \Z_d$ are $W_{(a,b)} := X_d^a Z_d^b \in U(d)$, where $(X_d |x\rangle) := |x + 1 \bmod d\rangle$ and $(Z_d |x\rangle) := \omega_d^x |x\rangle$. More generally, for any finite abelian phase-space group $\Gamma$ of order $d^2$—either a single-qudit group $\Z_d^2$ ($d \ge 2$), a multi-qudit product $\prod_{j=1}^n \Z_{d_j}^2$ ($d = \prod_j d_j$), or a finite-field symplectic space $\F_q^{2n}$ ($d = q^n$, $q = p^r$, with additive character $\chi : \F_q \to \C^\times$ and $W_{(a,b)} = X^a Z^b$)—the unitaries $\{W_u\}_{u \in \Gamma} \subset U(d)$ form a projective unitary representation and Hilbert--Schmidt orthonormal basis of $M_d(\C)$:
 \begin{equation}\label{eq:wh-law}
-W_u W_v = \chi(b \cdot a')\, W_{u+v}, \qquad W_u^* = \chi(a\cdot b)\, W_{-u}, \qquad \tau(W_u^* W_v) = \delta_{u,v},
+W_u W_v = \zeta(u, v)\, W_{u+v}, \qquad W_u^* = \zeta_u\, W_{-u}, \qquad \tau(W_u^* W_v) = \delta_{u,v},
 \end{equation}
-for all $u = (a,b), v = (a',b') \in \F_q^{2n}$. When $q = 2$, $W_u$ is (up to phases $\{\pm 1, \pm i\}$) the $n$-qubit Pauli group.
+where $\zeta(u,v), \zeta_u \in \mathbb{T}$ are unimodular scalar phases ($\zeta(u,v) = \omega_d^{b a'}$ on $\Z_d^2$, and $\zeta(u,v) = \chi(b\cdot a')$ on $\F_q^{2n}$). When $q = 2$, $\{W_u\}_{u \in \F_2^{2n}}$ is (up to phases $\{\pm 1, \pm i\}$) the $n$-qubit Pauli group.
 
 \section{Exact Dual Transference Between Weyl--Heisenberg QMS and Classical Phase-Space Cayley Graphs}
 
 \begin{theorem}[Exact Dual Transference]\label{thm:transference}
-Let $S = -S \subset \F_q^{2n}\setminus\{0\}$ with symmetric positive weights $w_s = w_{-s} > 0$, let $\mathcal{L}_S(X) = \sum_{s \in S} w_s(W_s^* X W_s - X)$ on $M_{q^n}(\C)$, and let $G_S = \Cay(\F_q^{2n}, S, w)$ with classical generator $(\Delta_{G_S} f)(u) = \sum_{s \in S} w_s(f(u+s) - f(u))$ on $\ell^\infty(\F_q^{2n})$. Then:
+Let $\Gamma$ be any finite abelian phase-space group of order $d^2$ ($d \ge 2$) equipped with Weyl--Heisenberg unitaries $\{W_u\}_{u \in \Gamma} \subset U(d)$ satisfying \eqref{eq:wh-law}, let $S = -S \subset \Gamma\setminus\{0\}$ with symmetric positive weights $w_s = w_{-s} > 0$, let $\mathcal{L}_S(X) = \sum_{s \in S} w_s(W_s^* X W_s - X)$ on $M_d(\C)$, and let $G_S = \Cay(\Gamma, S, w)$ with classical generator $(\Delta_{G_S} f)(u) = \sum_{s \in S} w_s(f(u+s) - f(u))$ on $\ell^\infty(\Gamma)$. Then:
 \begin{equation}\label{eq:transference}
 \kappa_{\CM}^{\cb}(\mathcal{L}_S) = \kappa_{\CM}^{\cb}(G_S) \le \kappa_{\EM}(G_S), \qquad
 \alpha_{\CMLSI}(\mathcal{L}_S) = \alpha_{\CMLSI}(G_S), \qquad
@@ -185,65 +181,68 @@ Let $S = -S \subset \F_q^{2n}\setminus\{0\}$ with symmetric positive weights $w_
 \end{theorem}
 
 \begin{proof}
-We construct two explicit unital, trace-preserving, injective $*$-homomorphisms intertwining $\mathcal{L}_S$ and $\Delta_{G_S}$ (after tensoring with $M_{q^n}(\C)$).
+We construct two explicit unital, trace-preserving, injective $*$-homomorphisms intertwining $\mathcal{L}_S$ and $\Delta_{G_S}$ (after tensoring with $M_d(\C)$) and verify directly the exact preservation of the forms $(\mathcal{A}, \mathcal{B})$, $(I, D)$, and $(\Gamma, \Gamma_2)$.
 
-\medskip\noindent\textbf{Step 1 (Weyl Comultiplication $\Delta_{\WH}$).}
-Define $\Delta_{\WH} : M_{q^n}(\C) \to \ell^\infty(\F_q^{2n}) \otimes M_{q^n}(\C)$ by
-\[
-\big(\Delta_{\WH}(X)\big)(u) := W_u^* X W_u \qquad (u \in \F_q^{2n}).
-\]
-Since each conjugation $X \mapsto W_u^* X W_u$ is a unital $*$-automorphism of $M_{q^n}(\C)$, $\Delta_{\WH}$ is a unital injective $*$-homomorphism. It preserves the normalized trace because
-\[
-(\tau_C \otimes \tau_Q)(\Delta_{\WH}(X)) = q^{-2n} \sum_{u \in \F_q^{2n}} \tau_Q(W_u^* X W_u) = \tau_Q(X).
-\]
-By \eqref{eq:wh-law}, $W_s W_u = \zeta_{s,u} W_{u+s}$ with $|\zeta_{s,u}| = 1$, hence $W_u^* W_s^* X W_s W_u = W_{u+s}^* X W_{u+s}$. Therefore, for every $u \in \F_q^{2n}$,
-\begin{align*}
-\big(\Delta_{\WH}(\mathcal{L}_S(X))\big)(u)
-&= \sum_{s \in S} w_s\big(W_u^* W_s^* X W_s W_u - W_u^* X W_u\big) \\
-&= \sum_{s \in S} w_s\big(W_{u+s}^* X W_{u+s} - W_u^* X W_u\big)
-= \big((\Delta_{G_S} \otimes \id_{M_{q^n}})(\Delta_{\WH}(X))\big)(u).
-\end{align*}
-For any finite-dimensional ancilla $M_m(\C)$, the map $\Phi_m := \Delta_{\WH} \otimes \id_{M_m} : M_{q^n}\otimes M_m \hookrightarrow \ell^\infty(\F_q^{2n})\otimes (M_{q^n}\otimes M_m)$ is a unital trace-preserving $*$-homomorphism intertwining $\mathcal{L}_S \otimes \id_{M_m}$ with $\Delta_{G_S} \otimes \id_{M_{q^n m}}$. Because every unital trace-preserving $*$-homomorphism preserves functional calculus ($\Phi_m(\rho^u) = \Phi_m(\rho)^u$), Hilbert--Schmidt inner products, $\Omega_\rho$, $D\Omega_\rho[\dot{\rho}]$, the semigroup $e^{t(\mathcal{L}_S\otimes\id_{M_m})}$, and hence its fixed-point expectation $\mathbb{E}_{\mathcal{L}_S\otimes\id_{M_m}} = \lim_{t\to\infty} e^{t(\mathcal{L}_S\otimes\id_{M_m})}$, we have for every $\rho \in \mathcal{D}_+(M_{q^n}\otimes M_m)$ and $\psi = \psi^*$:
-\begin{align*}
-\mathcal{A}_{\mathcal{L}_S \otimes \id_{M_m}}(\rho, \psi) &= \mathcal{A}_{\Delta_{G_S} \otimes \id_{M_{q^n m}}}(\Phi_m(\rho), \Phi_m(\psi)), \\
-\mathcal{B}_{\mathcal{L}_S \otimes \id_{M_m}}(\rho, \psi) &= \mathcal{B}_{\Delta_{G_S} \otimes \id_{M_{q^n m}}}(\Phi_m(\rho), \Phi_m(\psi)),
-\end{align*}
-and identically for $(I, D)$ and $(\Gamma, \Gamma_2)$. Taking the infimum over all $(\rho, \psi)$ and $m \ge 1$ proves
+\medskip\noindent\textbf{Step 1 (Weyl Comultiplication $\Delta_{\WH}$ and Exact Two-Point $\Omega$ Cancellation).}
+Define $\Delta_{\WH} : M_d(\C) \to \ell^\infty(\Gamma) \otimes M_d(\C)$ by $(\Delta_{\WH}(X))(u) := W_u^* X W_u$ ($u \in \Gamma$). Since each $X \mapsto W_u^* X W_u$ is a unital $*$-automorphism, $\Delta_{\WH}$ is an injective unital $*$-homomorphism preserving the normalized trace: $(\tau_C \otimes \tau_Q)(\Delta_{\WH}(X)) = d^{-2}\sum_{u\in\Gamma}\tau_Q(W_u^* X W_u) = \tau_Q(X)$. By \eqref{eq:wh-law}, $W_s W_u = \zeta(s,u) W_{u+s}$ with $|\zeta(s,u)|=1$, so $W_u^* W_s^* X W_s W_u = W_{u+s}^* X W_{u+s}$, yielding the exact intertwining
+\begin{equation}\label{eq:intertwine-wh}
+\Delta_{\WH} \circ \mathcal{L}_S = (\Delta_{G_S} \otimes \id_{M_d}) \circ \Delta_{\WH}.
+\end{equation}
+For any ancilla dimension $m \ge 1$, set $\Phi_m := \Delta_{\WH} \otimes \id_{M_m} : M_d\otimes M_m \hookrightarrow \ell^\infty(\Gamma) \otimes (M_d\otimes M_m)$, and write $\tilde{W}_u := W_u \otimes I_m$, $\tilde{\rho}(u) := \Phi_m(\rho)(u) = \tilde{W}_u^* \rho \tilde{W}_u$, and $\tilde{\psi}(u) := \Phi_m(\psi)(u) = \tilde{W}_u^* \psi \tilde{W}_u$. Because $\Delta_{G_S} \otimes \id_{M_{dm}}$ uses the \emph{two-point} logarithmic mean $\Omega(\tilde{\rho}(u), \tilde{\rho}(u+s))$ acting on discrete gradients $\nabla_s \tilde{\psi}(u) := \tilde{\psi}(u+s) - \tilde{\psi}(u)$ rather than the single-point $\Omega_\rho$, we verify the equality of $\mathcal{A}$ and $\mathcal{B}$ explicitly. For every $u \in \Gamma$ and $s \in S$, using $\tilde{W}_{u+s}^* \psi \tilde{W}_{u+s} = \tilde{W}_u^* \tilde{W}_s^* \psi \tilde{W}_s \tilde{W}_u$, we factor the discrete gradient as
+\begin{equation}\label{eq:grad-comm}
+\nabla_s \tilde{\psi}(u)
+= \tilde{W}_u^*\big(\tilde{W}_s^* \psi \tilde{W}_s - \psi\big)\tilde{W}_u
+= \tilde{W}_u^*\,[\tilde{W}_s^*, \psi]\,\tilde{W}_s \tilde{W}_u.
+\end{equation}
+Substituting \eqref{eq:grad-comm} together with $\tilde{\rho}(u)^{1-t} = \tilde{W}_u^* \rho^{1-t} \tilde{W}_u$ and $\tilde{\rho}(u+s)^t = \tilde{W}_u^*\tilde{W}_s^* \rho^t \tilde{W}_s \tilde{W}_u$ ($t \in [0, 1]$) into the two-point integrand for any pair $\psi_1, \psi_2 \in M_d\otimes M_m$, all four adjacent unitary pairs cancel identically ($\tilde{W}_u\tilde{W}_u^* = I$ and $\tilde{W}_s\tilde{W}_u\tilde{W}_u^*\tilde{W}_s^* = I$):
+\begin{equation}\label{eq:two-point-cancel}
+\tr\Big((\nabla_s\tilde{\psi}_1(u))^*\,\tilde{\rho}(u)^{1-t}\,(\nabla_s\tilde{\psi}_2(u))\,\tilde{\rho}(u+s)^t\Big)
+= \tr\Big([\tilde{W}_s^*, \psi_1]^*\,\rho^{1-t}\,[\tilde{W}_s^*, \psi_2]\,\rho^t\Big).
+\end{equation}
+Integrating over $t \in [0,1]$, averaging over $u \in \Gamma$ (the right-hand side is independent of $u$), and summing over $s \in S$ using $\tilde{W}_s^* = \zeta_s \tilde{W}_{-s}$ ($|\zeta_s|=1$) and $w_s = w_{-s}$ yields the exact bilinear identity
+\begin{equation}\label{eq:A-bilin-eq}
+\mathcal{A}_{\Delta_{G_S}\otimes\id_{M_{dm}}}\big(\Phi_m(\rho);\, \Phi_m(\psi_1), \Phi_m(\psi_2)\big)
+= \mathcal{A}_{\mathcal{L}_S\otimes\id_{M_m}}\big(\rho;\, \psi_1, \psi_2\big).
+\end{equation}
+Setting $\psi_1 = \psi_2 = \psi$ gives equality of $\mathcal{A}$. Setting $\psi_1 = \psi$, $\psi_2 = (\mathcal{L}_S\otimes\id_{M_m})\psi$ and applying \eqref{eq:intertwine-wh} gives equality of the first (Dirichlet) term in $\mathcal{B}$. Differentiating \eqref{eq:A-bilin-eq} (at $\psi_1 = \psi_2 = \psi$) along $\rho_r = \rho + r(\mathcal{L}_S\otimes\id_{M_m})\rho$ at $r = 0$ and again applying \eqref{eq:intertwine-wh} gives equality of the Fr\'echet derivative term in $\mathcal{B}$, hence $\mathcal{B}_{\Delta_{G_S}\otimes\id_{M_{dm}}}(\Phi_m(\rho), \Phi_m(\psi)) = \mathcal{B}_{\mathcal{L}_S\otimes\id_{M_m}}(\rho, \psi)$. Because $\Phi_m$ is a unital trace-preserving $*$-homomorphism satisfying \eqref{eq:intertwine-wh}, it also intertwines $e^{t(\mathcal{L}_S\otimes\id_{M_m})}$ and $\mathbb{E}_{\mathcal{L}_S\otimes\id_{M_m}} = \lim_{t\to\infty} e^{t(\mathcal{L}_S\otimes\id_{M_m})}$, preserving $(I, D)$ and $(\Gamma, \Gamma_2)$. Taking the infimum over all $(\rho, \psi)$ and $m \ge 1$ proves
 \[
 \kappa_{\CM}^{\cb}(\mathcal{L}_S) \ge \kappa_{\CM}^{\cb}(G_S), \qquad \alpha_{\CMLSI}(\mathcal{L}_S) \ge \alpha_{\CMLSI}(G_S), \qquad \kappa_{\BE}^{\cb}(\mathcal{L}_S) \ge \kappa_{\BE}^{\cb}(G_S).
 \]
 
 \medskip\noindent\textbf{Step 2 (Bell-Basis Maximal Abelian Embedding $\iota_{\mathrm{Bell}}$).}
-Let $|\Omega_0\rangle := q^{-n/2}\sum_{x \in \F_q^n} |x\rangle \otimes |x\rangle \in \C^{q^n}\otimes \C^{q^n}$, and for each $u \in \F_q^{2n}$ set $|\Phi_u\rangle := (W_u \otimes I_{q^n})|\Omega_0\rangle$ and $P_u := |\Phi_u\rangle\langle \Phi_u|$. By \eqref{eq:wh-law},
+Let $|\Omega_0\rangle := d^{-1/2}\sum_{x} |x\rangle \otimes |x\rangle \in \C^d\otimes \C^d$, and for each $u \in \Gamma$ set $|\Phi_u\rangle := (W_u \otimes I_d)|\Omega_0\rangle$ and $P_u := |\Phi_u\rangle\langle \Phi_u|$. By \eqref{eq:wh-law}, $\langle \Phi_u | \Phi_v \rangle = \tau_Q(W_u^* W_v) = \delta_{u,v}$, so $\{P_u\}_{u \in \Gamma}$ is a complete set of $d^2$ mutually orthogonal rank-1 projections in $M_d\otimes M_d$. Define $\iota_{\mathrm{Bell}} : \ell^\infty(\Gamma) \hookrightarrow M_d(\C) \otimes M_d(\C)$ by $\iota_{\mathrm{Bell}}(f) := \sum_{u \in \Gamma} f(u)\,P_u$. Then $\iota_{\mathrm{Bell}}$ is an injective unital trace-preserving $*$-homomorphism, and $(W_s^* \otimes I_d) P_u (W_s \otimes I_d) = P_{u-s}$ (equivalently $(W_s\otimes I_d)P_u = P_{u+s}(W_s\otimes I_d)$). Since $w_s = w_{-s}$, relabeling $v = u - s$ gives the exact intertwining
+\begin{equation}\label{eq:intertwine-bell}
+(\mathcal{L}_S \otimes \id_{M_d}) \circ \iota_{\mathrm{Bell}} = \iota_{\mathrm{Bell}} \circ \Delta_{G_S}.
+\end{equation}
+For any ancilla $M_m$, set $\Psi_m := \iota_{\mathrm{Bell}} \otimes \id_{M_m}$, so $\Psi_m(\rho) = \sum_{u \in \Gamma} P_u \otimes \rho_u$ and $\Psi_m(\psi) = \sum_{u \in \Gamma} P_u \otimes \psi_u$. By mutual orthogonality of $\{P_u\}$, $\Psi_m(\rho)^t = \sum_u P_u \otimes \rho_u^t$ and
 \[
-\langle \Phi_u | \Phi_v \rangle = \langle \Omega_0 | (W_u^* W_v \otimes I_{q^n}) | \Omega_0 \rangle = \tau_Q(W_u^* W_v) = \delta_{u,v},
+[W_s \otimes I_{dm},\, \Psi_m(\psi)]
+= \sum_{u \in \Gamma} (W_s\otimes I_d) P_u \otimes (\psi_u - \psi_{u+s}).
 \]
-so $\{P_u\}_{u \in \F_q^{2n}}$ is a complete set of $q^{2n}$ mutually orthogonal rank-1 projections in $M_{q^n}\otimes M_{q^n}$. Define $\iota_{\mathrm{Bell}} : \ell^\infty(\F_q^{2n}) \hookrightarrow M_{q^n}(\C) \otimes M_{q^n}(\C)$ by $\iota_{\mathrm{Bell}}(f) := \sum_{u \in \F_q^{2n}} f(u)\,P_u$. Clearly $\iota_{\mathrm{Bell}}$ is an injective unital $*$-homomorphism preserving the normalized trace ($\tau_{Q\otimes Q}(P_u) = q^{-2n} = \tau_C(\delta_u)$). Moreover, using \eqref{eq:wh-law}, $(W_s^* \otimes I) P_u (W_s \otimes I) = P_{u-s}$ (the unimodular phase cancels between ket and bra). Since $w_s = w_{-s}$, relabeling $v = u - s$ gives
-\begin{align*}
-(\mathcal{L}_S \otimes \id_{M_{q^n}})(\iota_{\mathrm{Bell}}(f))
-&= \sum_{u \in \F_q^{2n}} f(u) \sum_{s \in S} w_s (P_{u-s} - P_u) \\
-&= \sum_{v \in \F_q^{2n}} \left(\sum_{s \in S} w_s (f(v+s) - f(v))\right) P_v
-= \iota_{\mathrm{Bell}}(\Delta_{G_S} f).
-\end{align*}
-Tensoring with $\id_{M_m}$ gives the unital trace-preserving $*$-homomorphism $\Psi_m := \iota_{\mathrm{Bell}} \otimes \id_{M_m}$ intertwining $\Delta_{G_S} \otimes \id_{M_m}$ with $\mathcal{L}_S \otimes \id_{M_{q^n m}}$. Repeating the invariance argument of Step~1 yields the reverse inequalities $\kappa_{\CM}^{\cb}(G_S) \ge \kappa_{\CM}^{\cb}(\mathcal{L}_S)$, $\alpha_{\CMLSI}(G_S) \ge \alpha_{\CMLSI}(\mathcal{L}_S)$, and $\kappa_{\BE}^{\cb}(G_S) \ge \kappa_{\BE}^{\cb}(\mathcal{L}_S)$. Finally, $\kappa_{\CM}^{\cb}(G_S) \le \kappa_{\CM}(G_S \otimes \id_{\C}) = \kappa_{\EM}(G_S)$ by definition.
+Using $((W_s\otimes I_d)P_u)^* (P_v\otimes\cdot) (W_s\otimes I_d)P_{u'} = \delta_{u, u'}\delta_{v, u+s}\, P_u \otimes (\cdot)$ and $\tr(P_u) = 1$, we obtain for all $t \in [0, 1]$:
+\[
+\tr\Big([W_s\otimes I_{dm}, \Psi_m(\psi_1)]^*\,\Psi_m(\rho)^{1-t}\,[W_s\otimes I_{dm}, \Psi_m(\psi_2)]\,\Psi_m(\rho)^t\Big)
+= \sum_{u \in \Gamma} \tr\Big((\psi_{1, u+s} - \psi_{1, u})^*\,\rho_{u+s}^{1-t}\,(\psi_{2, u+s} - \psi_{2, u})\,\rho_u^t\Big).
+\]
+Integrating over $t \in [0, 1]$, changing $t \mapsto 1 - t$ (or relabeling $s \mapsto -s$ with $w_s = w_{-s}$), and summing over $s \in S$ yields $\mathcal{A}_{\mathcal{L}_S\otimes\id_{M_{dm}}}(\Psi_m(\rho); \Psi_m(\psi_1), \Psi_m(\psi_2)) = \mathcal{A}_{\Delta_{G_S}\otimes\id_{M_m}}(\rho; \psi_1, \psi_2)$. Differentiating in $\rho$ and polarizing via \eqref{eq:intertwine-bell} yields exact equality of $\mathcal{B}$, while $(I, D)$ and $(\Gamma, \Gamma_2)$ are preserved directly. Taking the infimum over $(\rho, \psi)$ and $m \ge 1$ yields the reverse inequalities $\kappa_{\CM}^{\cb}(G_S) \ge \kappa_{\CM}^{\cb}(\mathcal{L}_S)$, $\alpha_{\CMLSI}(G_S) \ge \alpha_{\CMLSI}(\mathcal{L}_S)$, and $\kappa_{\BE}^{\cb}(G_S) \ge \kappa_{\BE}^{\cb}(\mathcal{L}_S)$. Finally, $\kappa_{\CM}^{\cb}(G_S) \le \kappa_{\CM}(G_S \otimes \id_{\C}) = \kappa_{\EM}(G_S)$ by definition.
 \end{proof}
 
-\begin{remark}[Dual Transference as a Two-Way Engine]
-Theorem~\ref{thm:transference} works in \emph{both} directions: (i) any \emph{upper bound} constructed on $\mathcal{L}_S \otimes \id_{M_m}$ (such as the $M_2$-ancilla coherence witness in Theorems~\ref{thm:1q-dichotomy}--\ref{thm:dep-k4}) automatically upper-bounds $\kappa_{\CM}^{\cb}(G_S)$ of the classical Cayley graph $G_S$, and (ii) any \emph{lower bound} proved on the classical graph coupled to matrix ancillas $\Delta_{G_S} \otimes \id_{M_m}$ (such as the Lieb-concavity Bochner lift in Theorem~\ref{thm:lieb-bochner}) automatically lower-bounds $\kappa_{\CM}^{\cb}(\mathcal{L}_S)$ and $\alpha_{\CMLSI}(\mathcal{L}_S)$ of the non-commuting Pauli / Weyl--Heisenberg QMS!
+\begin{remark}[Relation to Group Transference Literature]
+Step~1 ($\Delta_{\WH}$) is a finite Weyl--Heisenberg instance of the one-way comultiplication transference framework introduced for complete MLSI of group-type QMS in Gao--Junge--LaRacuente \cite{GaoJungeLaRacuente2020}, Bardet et al.\ \cite{BardetEtAl2021}, and Brannan--Gao--Junge \cite{BrannanGaoJunge2022}. Pairing Step~1 with the Bell-basis embedding $\iota_{\mathrm{Bell}}$ in Step~2 upgrades one-way comparison to exact \emph{two-way} equality \eqref{eq:transference} for $\kappa_{\CM}^{\cb}$, $\alpha_{\CMLSI}$, and $\kappa_{\BE}^{\cb}$, which is essential below: it transfers \emph{upper bounds} from quantum ancilla witnesses on $\mathcal{L}_S \otimes \id_{M_2}$ directly onto classical Cayley graphs such as $K_4$, while transferring Lieb-concavity \emph{lower bounds} from $\Delta_{G_S}\otimes\id_{M_m}$ back onto non-commuting Pauli QMS.
 \end{remark}
 
 \section{Complete 1-Qubit Pauli Ancilla Curvature-Drop Dichotomy}
 
-Consider a general anisotropic 1-qubit Pauli semigroup on $M_2(\C)$:
+Consider a general ergodic anisotropic 1-qubit Pauli semigroup on $M_2(\C)$. By unitary equivalence permuting the three Pauli axes $\{\sigma_1, \sigma_2, \sigma_3\}$, we order the jump rates without loss of generality as
 \begin{equation}\label{eq:1q-pauli}
-\mathcal{L}_w(X) := \sum_{k=1}^3 w_k (\sigma_k X \sigma_k - X), \qquad w_1 \ge w_2 > 0, \quad w_3 \ge 0,
+\mathcal{L}_w(X) := \sum_{k=1}^3 w_k (\sigma_k X \sigma_k - X), \qquad w_1 \ge w_2 \ge w_3 \ge 0, \quad w_2 > 0.
 \end{equation}
-where $\sigma_1, \sigma_2, \sigma_3$ are the standard Pauli matrices. The eigenvalues of $-\mathcal{L}_w$ on traceless observables are $\gamma_1 := 2(w_2 + w_3) \le \gamma_2 := 2(w_1 + w_3) \le \gamma_3 := 2(w_1 + w_2)$, so $\mathcal{L}_w$ is primitive with unique stationary state $I_2/2$ and spectral gap $\lambda_1 = \gamma_1 = 2(w_2 + w_3) > 0$.
+The eigenvalues of $-\mathcal{L}_w$ on traceless observables are $\gamma_1 := 2(w_2 + w_3) \le \gamma_2 := 2(w_1 + w_3) \le \gamma_3 := 2(w_1 + w_2)$, so $\mathcal{L}_w$ is primitive with unique stationary density $I_2 \in \mathcal{D}_+(M_2)$ (i.e.\ unit-trace matrix $I_2/2$) and spectral gap $\lambda_1 = \gamma_1 = 2(w_2 + w_3) > 0$.
 
 \begin{theorem}[Complete 1-Qubit Pauli Ancilla Curvature-Drop Dichotomy]\label{thm:1q-dichotomy}
-For every ergodic 1-qubit Pauli semigroup $\mathcal{L}_w$ with $w_1 \ge w_2 > 0$ and $w_3 \ge 0$:
+For every ergodic 1-qubit Pauli semigroup $\mathcal{L}_w$ with $w_1 \ge w_2 \ge w_3 \ge 0$ and $w_2 > 0$:
 \begin{enumerate}[label=(\alph*),nosep]
-    \item \textbf{Universal No-Ancilla Lichnerowicz Sharpness:} $\kappa_{\CM}(\mathcal{L}_w) = \lambda_1 = 2(w_2 + w_3)$ for all $w_1 \ge w_2 > 0$, $w_3 \ge 0$.
+    \item \textbf{Universal No-Ancilla Lichnerowicz Sharpness:} $\kappa_{\CM}(\mathcal{L}_w) = \lambda_1 = 2(w_2 + w_3)$ for all $w_1 \ge w_2 \ge w_3 \ge 0$ with $w_2 > 0$ (extending the isotropic depolarizing sharpness of \cite{CarlenMaas2017,MunchWirthZhang2024} to the full anisotropic cone).
     \item \textbf{Exact If-and-Only-If Ancilla Curvature Drop:}
     \begin{equation}\label{eq:dichotomy}
     \kappa_{\CM}^{\cb}(\mathcal{L}_w) < \kappa_{\CM}(\mathcal{L}_w) = \lambda_1 \quad \Longleftrightarrow \quad w_3 > 0.
@@ -336,17 +335,17 @@ Thus $D_0(\hat{\mathbf{r}}) \succeq 0$ identically, so $M_B(\mathbf{r}) - \gamma
 \begin{proof}[Proof of Theorem~\ref{thm:1q-dichotomy}(b)]
 If $w_3 = 0$, the generator $\mathcal{L}_w$ has triangle-free jump set $S = \{X, Y\} \subset \F_2^2$ ($a_1 = 0$), so Theorem~\ref{thm:lieb-bochner}(b) below immediately yields $\kappa_{\CM}^{\cb}(\mathcal{L}_w) \ge 2\min(w_1, w_2) = 2w_2 = \lambda_1$, hence $\kappa_{\CM}^{\cb}(\mathcal{L}_w) = \kappa_{\CM}(\mathcal{L}_w) = \lambda_1$.
 
-Conversely, suppose $w_1 \ge w_2 > 0$ and $w_3 > 0$. On $M_2(\C) \otimes M_2(\C)$ with $\mathcal{L}_w \otimes \id_{M_2}$, consider the family of full-rank states ($p \in (0, 1)$, $\varepsilon > 0$) and self-adjoint ancilla-coherence potentials ($b, c \in \R$):
+Conversely, suppose $w_1 \ge w_2 \ge w_3 > 0$. On $M_2(\C) \otimes M_2(\C)$ (normalized trace $\tau = \frac{1}{4}\tr$) with $\mathcal{L}_w \otimes \id_{M_2}$, consider the family of full-rank states ($p \in (0, 1)$, $\varepsilon > 0$) and self-adjoint ancilla-coherence potentials ($b, c \in \R$):
 \begin{equation}\label{eq:ancilla-witness}
-\rho_{p,\varepsilon} := \frac{2}{1 + \varepsilon}\left(\rho_1(p) \otimes |0\rangle\langle 0| + \varepsilon\,\frac{I_2}{2} \otimes |1\rangle\langle 1|\right), \qquad
+\rho_{p,\varepsilon} := \frac{4}{1 + \varepsilon}\left(\rho_1(p) \otimes |0\rangle\langle 0| + \varepsilon\,\frac{I_2}{2} \otimes |1\rangle\langle 1|\right), \qquad
 \psi_{b,c} := X_{b,c} \otimes |0\rangle\langle 1| + X_{b,c}^* \otimes |1\rangle\langle 0|,
 \end{equation}
-where $\rho_1(p) := \operatorname{diag}(p, 1-p)$ and $X_{b,c} := b|0\rangle\langle 1| + c|1\rangle\langle 0|$. Crucial simplification: since $\mathcal{L}_w(I_2/2) = 0$ identically, the singular partial derivative $\partial_2 \theta(\lambda_i, \varepsilon/2)$ in $D\Omega_{\rho_{p,\varepsilon}}[(\mathcal{L}_w\otimes\id)\rho_{p,\varepsilon}]$ is multiplied by $0$! Moreover, $\mathcal{L}_w(\rho_1(p)) = \operatorname{diag}\big((w_1+w_2)(1-2p), -(w_1+w_2)(1-2p)\big)$ is diagonal in the same eigenbasis as $\rho_1(p)$. As $\varepsilon \to 0^+$,
+where $\rho_1(p) := \operatorname{diag}(p, 1-p)$ and $X_{b,c} := b|0\rangle\langle 1| + c|1\rangle\langle 0|$, so $\tau(\rho_{p,\varepsilon}) = 1$. Since $\mathcal{L}_w(I_2/2) = 0$ identically, the singular partial derivative $\partial_2 \theta(\lambda_i, \varepsilon/2)$ in $D\Omega_{\rho_{p,\varepsilon}}[(\mathcal{L}_w\otimes\id)\rho_{p,\varepsilon}]$ is multiplied by $0$, and $\mathcal{L}_w(\rho_1(p)) = \operatorname{diag}\big((w_1+w_2)(1-2p), -(w_1+w_2)(1-2p)\big)$ is diagonal in the same eigenbasis as $\rho_1(p)$. Moreover, $[\sigma_k \otimes I_2, \psi_{b,c}] = [\sigma_k, X_{b,c}]\otimes|0\rangle\langle 1| - [\sigma_k, X_{b,c}]^*\otimes|1\rangle\langle 0|$ (as $\sigma_k^* = \sigma_k$); because $\rho_{p,\varepsilon}$ is block-diagonal with $\theta(\varepsilon/2, \lambda_i) = \theta(\lambda_i, \varepsilon/2)$, the $|1\rangle\langle 0|$ block contributes identically to the $|0\rangle\langle 1|$ block in both $\mathcal{A}$ and $\mathcal{B}$, multiplying both forms by $2$ and leaving $\mathcal{B}/\mathcal{A}$ invariant. For fixed $p \in (0, 1)$ and $0 < \varepsilon < \min(2p, 2(1-p))$, setting $\lambda_0 = p$, $\lambda_1 = 1 - p$ and writing $\ln(2\lambda_i/\varepsilon) = \ln(1/\varepsilon)\big(1 + \frac{\ln(2\lambda_i)}{\ln(1/\varepsilon)}\big)$ gives the explicit asymptotic expansions as $\varepsilon \to 0^+$:
 \[
-\theta(\lambda_i, \varepsilon/2) = \frac{\lambda_i}{\ln(1/\varepsilon)}\big(1 + o(1)\big), \qquad
-\partial_1\theta(\lambda_i, \varepsilon/2) = \frac{1}{\ln(1/\varepsilon)}\big(1 + o(1)\big) \qquad (\lambda_0 = p,\ \lambda_1 = 1-p).
+\theta(\lambda_i, \varepsilon/2) = \frac{\lambda_i}{\ln(1/\varepsilon)}\Big(1 + O\!\big((\ln(1/\varepsilon))^{-1}\big)\Big), \qquad
+\partial_1\theta(\lambda_i, \varepsilon/2) = \frac{1}{\ln(1/\varepsilon)}\Big(1 + O\!\big((\ln(1/\varepsilon))^{-1}\big)\Big),
 \]
-Rescaling $\mathcal{A}$ and $\mathcal{B}$ by $\ln(1/\varepsilon)$ and taking $\varepsilon \to 0^+$ followed by $p \to 1^-$ (where $\lambda_0 \to 1$, $\lambda_1 \to 0$, $\dot{\lambda}_0 \to -(w_1+w_2)$, $\dot{\lambda}_1 \to +(w_1+w_2)$) yields the exact limiting quadratic forms (up to a common positive factor $\frac{1}{2}$):
+where the $O((\ln(1/\varepsilon))^{-1})$ remainder is uniform on any compact subset of $p \in (0, 1)$. Rescaling $\mathcal{A}$ and $\mathcal{B}$ by $\ln(1/\varepsilon)$, taking the limit $\varepsilon \to 0^+$ at fixed $p \in (0, 1)$, and then letting $p \to 1^-$ (where $\lambda_0 \to 1$, $\lambda_1 \to 0$, $\dot{\lambda}_0 \to -(w_1+w_2)$, $\dot{\lambda}_1 \to +(w_1+w_2)$) yields the exact limiting quadratic forms (up to a common positive scale factor):
 \begin{align}
 A_1(b, c) &= w_1(b - c)^2 + w_2(b + c)^2 + 4 w_3 b^2, \label{eq:A1-1q}\\
 B_1(b, c) &= 2 w_1(w_1 + 2w_3)(b - c)^2 + 2 w_2(w_2 + 2w_3)(b + c)^2 + 8 w_3^2 b^2. \label{eq:B1-1q}
@@ -421,16 +420,16 @@ Hence $\kappa_{\CM}^{\cb}(\mathcal{L}_w) \le \kappa_{\CM}(\mathcal{L}_w \otimes 
 
 \section{Universal $d$-Dimensional Depolarizing Upper Bound and Analytical Quantum-vs-Classical Separation on $K_4$}
 
-Consider the $d$-dimensional depolarizing QMS ($d = q^n \ge 2$):
+Consider the $d$-dimensional depolarizing QMS for any integer $d \ge 2$ over the clock-and-shift phase space $\Gamma_d = \Z_d^2$:
 \[
-\mathcal{L}_{\dep, d}(X) := \sum_{s \in \F_q^{2n}\setminus\{0\}} \big(W_s^* X W_s - X\big) = d\,\tr(X)\,I_d - d^2 X,
+\mathcal{L}_{\dep, d}(X) := \sum_{s \in \Gamma_d\setminus\{0\}} \big(W_s^* X W_s - X\big) = d\,\tr(X)\,I_d - d^2 X,
 \]
-whose spectral gap is $\lambda_1 = d^2$ and whose dual classical phase-space graph is the complete graph $K_{d^2}$ with unit edge weights.
+whose spectral gap is $\lambda_1 = d^2$ and whose dual classical phase-space graph is the complete graph $K_{d^2} = \Cay(\Z_d^2, \Z_d^2\setminus\{0\})$ with unit edge weights.
 
 \begin{theorem}[Universal Depolarizing Upper Bound and Rigorous $K_4$ Separation]\label{thm:dep-k4}
 \leavevmode
 \begin{enumerate}[label=(\alph*),nosep]
-    \item \textbf{Universal $d$-Dimensional Upper Bound:} For every $d \ge 2$,
+    \item \textbf{Universal $d$-Dimensional Upper Bound:} For every integer $d \ge 2$,
     \begin{equation}\label{eq:dep-ub}
     \frac{\kappa_{\CM}^{\cb}(\mathcal{L}_{\dep, d})}{\lambda_1}
     = \frac{\kappa_{\CM}^{\cb}(K_{d^2})}{d^2}
@@ -450,23 +449,23 @@ whose spectral gap is $\lambda_1 = d^2$ and whose dual classical phase-space gra
 \end{theorem}
 
 \begin{proof}[Proof of Theorem~\ref{thm:dep-k4}(a)]
-On $M_d(\C) \otimes M_2(\C)$, take the ancilla-coherence state and potential
+On $M_d(\C) \otimes M_2(\C)$ ($\tau = (2d)^{-1}\tr$), take the ancilla-coherence state and potential
 \[
-\rho_{p,\varepsilon} \propto \rho_1(p) \otimes |0\rangle\langle 0| + \varepsilon\,\frac{I_d}{d} \otimes |1\rangle\langle 1|, \qquad
+\rho_{p,\varepsilon} := \frac{2d}{1+\varepsilon}\left(\rho_1(p) \otimes |0\rangle\langle 0| + \varepsilon\,\frac{I_d}{d} \otimes |1\rangle\langle 1|\right), \qquad
 \psi := A \otimes |0\rangle\langle 1| + A^* \otimes |1\rangle\langle 0|,
 \]
-where $\rho_1(p) := \operatorname{diag}\!\big(p, \frac{1-p}{d-1}, \dots, \frac{1-p}{d-1}\big)$ and $A := |0\rangle\langle 1|$. As in the proof of Theorem~\ref{thm:1q-dichotomy}(b), $\mathcal{L}_{\dep, d}(I_d/d) = 0$ kills the singular $\partial_2 \theta$ contribution, and $\mathcal{L}_{\dep, d}(\rho_1(p)) = d I_d - d^2 \rho_1(p)$ is diagonal. Moreover, $\tr(A) = 0$ implies $\mathcal{L}_{\dep, d}(A) = -d^2 A$.
+where $\rho_1(p) := \operatorname{diag}\!\big(p, \frac{1-p}{d-1}, \dots, \frac{1-p}{d-1}\big)$ and $A := |0\rangle\langle 1|$. As in Theorem~\ref{thm:1q-dichotomy}(b), $\mathcal{L}_{\dep, d}(I_d/d) = 0$ eliminates $\partial_2 \theta$, $\mathcal{L}_{\dep, d}(\rho_1(p)) = d I_d - d^2 \rho_1(p)$ is diagonal, and $\tr(A) = 0$ implies $\mathcal{L}_{\dep, d}(A) = -d^2 A$. For the lower off-diagonal block $|1\rangle\langle 0|$, $[W_s, A^*] = -[W_s^*, A]^* = -\zeta_s [W_{-s}, A]^*$; since $\theta(\varepsilon/d, \lambda_i) = \theta(\lambda_i, \varepsilon/d)$ and $S = -S$ has unit weights, summing over $s \in \Gamma_d\setminus\{0\}$ produces an identical copy of the $|0\rangle\langle 1|$ contribution in both $\mathcal{A}$ and $\mathcal{B}$, leaving $\mathcal{B}/\mathcal{A}$ unchanged.
 
-For any diagonal matrix $D \in M_d(\C)$, the orthonormal unitary basis $\{W_s\}_{s \in \F_q^{2n}}$ satisfies the twirling identity $\sum_{s} W_s^* M W_s = d\,\tr(M)\,I_d$ for all $M \in M_d(\C)$. Expanding $[W_s, A]^* D [W_s, A]$ and summing over all $d^2$ basis elements (note $W_0 = I_d$ commutes with $A$) yields the exact operator identity:
+For any diagonal matrix $D \in M_d(\C)$, the orthonormal unitary basis $\{W_s\}_{s \in \Gamma_d}$ satisfies the twirling identity $\sum_{s\in\Gamma_d} W_s^* M W_s = d\,\tr(M)\,I_d$ for all $M \in M_d(\C)$. Expanding $[W_s, A]^* D [W_s, A]$ and summing over all $d^2$ basis elements (note $W_0 = I_d$ commutes with $A$) yields the exact operator identity:
 \begin{equation}\label{eq:unitary-basis-id}
-\sum_{s \in \F_q^{2n}\setminus\{0\}} [W_s, A]^* D [W_s, A]
+\sum_{s \in \Gamma_d\setminus\{0\}} [W_s, A]^* D [W_s, A]
 = d\,\tr(D)\,A^* A - d\,\tr(DA)\,A^* - d\,\tr(A^* D)\,A + d\,\tr(A^* D A)\,I_d.
 \end{equation}
 For $A = |0\rangle\langle 1|$ and diagonal $D = \operatorname{diag}(D_{00}, \dots, D_{d-1,d-1})$, we have $\tr(A^* A) = 1$, $\tr(DA) = \tr(A^* D) = 0$, and $\tr(A^* D A) = D_{00}$, so taking the trace of \eqref{eq:unitary-basis-id} gives
 \[
 F(D) := \sum_{s \ne 0} \tr\!\big([W_s, A]^* D [W_s, A]\big) = d\,\tr(D) + d^2 D_{00}.
 \]
-Rescaling $\mathcal{A}$ and $\mathcal{B}$ by $\ln(1/\varepsilon)$ and sending $\varepsilon \to 0^+$ gives, for every $p \in (0, 1)$,
+For fixed $p \in (0, 1)$ and $0 < \varepsilon < \min_i(d\lambda_i)$, $\theta(\lambda_i, \varepsilon/d) = \frac{\lambda_i}{\ln(1/\varepsilon)}(1 + O((\ln(1/\varepsilon))^{-1}))$ and $\partial_1\theta(\lambda_i, \varepsilon/d) = \frac{1}{\ln(1/\varepsilon)}(1 + O((\ln(1/\varepsilon))^{-1}))$ uniformly, so rescaling by $\ln(1/\varepsilon)$ and sending $\varepsilon \to 0^+$ yields
 \[
 \frac{\mathcal{B}(\rho_{p,\varepsilon}, \psi)}{\mathcal{A}(\rho_{p,\varepsilon}, \psi)} \xrightarrow{\varepsilon \to 0^+}
 \frac{d^2 F(\rho_1(p)) + \frac{1}{2} F(\mathcal{L}_{\dep, d}(\rho_1(p)))}{F(\rho_1(p))}.
@@ -648,15 +647,15 @@ Every Bernstein coefficient is strictly positive, proving $M(x) \preceq \frac{17
 
 \section{Non-Commutative Lieb-Concavity Bochner Lift and Dimension-Free Complete MLSI}
 
-We now lift the combinatorial $\sigma_s$-bijection Bochner decomposition from our companion study of $q$-deformed classical schemes \cite{Eriksson2026QDeformed} into the full matrix-ancilla setting $\ell^\infty(\F_q^{2n}) \otimes M_m(\C)$—and hence, via Theorem~\ref{thm:transference}, to every symmetric Pauli and Weyl--Heisenberg QMS.
+We now lift the combinatorial $\sigma_s$-bijection Bochner decomposition from our companion study of $q$-deformed classical schemes \cite{Eriksson2026QDeformed} into the full matrix-ancilla setting $\ell^\infty(\Gamma) \otimes M_m(\C)$—and hence, via Theorem~\ref{thm:transference}, to every symmetric Pauli and Weyl--Heisenberg QMS on $M_d(\C)$ ($d \ge 2$).
 
-For a symmetric subset $S = -S \subset \F_q^{2n}\setminus\{0\}$ and each $s \in S$, denote the set of common-neighbor triangle directions by
+For a symmetric subset $S = -S \subset \Gamma\setminus\{0\}$ and each $s \in S$, denote the set of common-neighbor triangle directions by
 \[
 T_s := \{t \in S \setminus \{s\} : t - s \in S\} = S \cap (s + S), \qquad a_1(S) := \min_{s \in S} |T_s|.
 \]
 
 \begin{theorem}[Non-Commutative Lieb-Concavity Bochner Lift]\label{thm:lieb-bochner}
-Let $S = -S \subset \F_q^{2n}\setminus\{0\}$ be a symmetric jump set with associated Weyl--Heisenberg QMS $\mathcal{L}_S(X) = \sum_{s \in S} w_s(W_s^* X W_s - X)$ and phase-space Cayley graph $G_S = \Cay(\F_q^{2n}, S, w)$.
+Let $\Gamma$ be a finite abelian phase-space group of order $d^2$ ($d \ge 2$), and let $S = -S \subset \Gamma\setminus\{0\}$ be a symmetric jump set with associated Weyl--Heisenberg QMS $\mathcal{L}_S(X) = \sum_{s \in S} w_s(W_s^* X W_s - X)$ and phase-space Cayley graph $G_S = \Cay(\Gamma, S, w)$.
 \begin{enumerate}[label=(\alph*),nosep]
     \item \textbf{Unit-Weight Theorem with Triangles:} Suppose $w_s = 1$ for all $s \in S$ and
     \begin{equation}\label{eq:bijection-cond}
@@ -667,7 +666,7 @@ Let $S = -S \subset \F_q^{2n}\setminus\{0\}$ be a symmetric jump set with associ
     \kappa_{\CM}^{\cb}(\mathcal{L}_S) = \kappa_{\CM}^{\cb}(G_S) \;\ge\; 2 + \frac{a_1(S)}{2}, \qquad
     \alpha_{\CMLSI}(\mathcal{L}_S) = \alpha_{\CMLSI}(G_S) \;\ge\; 4 + a_1(S).
     \end{equation}
-    \item \textbf{Weighted Triangle-Free $n$-Qubit Theorem:} Suppose $q = 2$ (so $2s = 0$ for all $s \in S \subset \F_2^{2n}\setminus\{0\}$), $a_1(S) = 0$ (no triangles in $G_S$), and $w_s > 0$ are arbitrary positive weights. Then
+    \item \textbf{Weighted Triangle-Free $n$-Qubit Theorem:} Suppose $\Gamma = \F_2^{2n}$ (so $2s = 0$ for all $s \in S \subset \F_2^{2n}\setminus\{0\}$), $a_1(S) = 0$ (no triangles in $G_S$), and $w_s > 0$ are arbitrary positive weights. Then
     \begin{equation}\label{eq:lieb-weighted}
     \kappa_{\CM}^{\cb}(\mathcal{L}_S) = \kappa_{\CM}^{\cb}(G_S) \;\ge\; 2\min_{s \in S} w_s, \qquad
     \alpha_{\CMLSI}(\mathcal{L}_S) \;\ge\; 4\min_{s \in S} w_s.
@@ -676,9 +675,9 @@ Let $S = -S \subset \F_q^{2n}\setminus\{0\}$ be a symmetric jump set with associ
 \end{theorem}
 
 \begin{proof}
-By Theorem~\ref{thm:transference}, it suffices to bound $\kappa_{\CM}(\Delta_{G_S} \otimes \id_{M_m})$ uniformly over all ancilla dimensions $m \ge 1$. Let $\rho : \F_q^{2n} \to \mathbb{S}_{++}^m$ and $\psi : \F_q^{2n} \to \mathbb{H}_m$ (self-adjoint matrices). Writing $\nabla_s \psi(x) := \psi_{x+s} - \psi_x \in \mathbb{H}_m$ and $\Omega_{x,s} := \Omega(\rho_x, \rho_{x+s})$, the Carlen--Maas forms on $\ell^\infty(\F_q^{2n}) \otimes M_m$ read (up to the common trace normalization $q^{-2n} m^{-1}$):
+By Theorem~\ref{thm:transference}, it suffices to bound $\kappa_{\CM}(\Delta_{G_S} \otimes \id_{M_m})$ uniformly over all ancilla dimensions $m \ge 1$. Let $\rho : \Gamma \to \mathbb{S}_{++}^m$ and $\psi : \Gamma \to \mathbb{H}_m$ (self-adjoint matrices). Writing $\nabla_s \psi(x) := \psi_{x+s} - \psi_x \in \mathbb{H}_m$ and $\Omega_{x,s} := \Omega(\rho_x, \rho_{x+s})$, the Carlen--Maas forms on $\ell^\infty(\Gamma) \otimes M_m$ read (up to the common trace normalization $d^{-2} m^{-1}$):
 \begin{align*}
-\mathcal{A}(\rho, \psi) &= \frac{1}{2}\sum_{x \in \F_q^{2n}} \sum_{s \in S} w_s \big\langle \nabla_s\psi(x),\, \Omega_{x,s}(\nabla_s\psi(x)) \big\rangle_{\HS}, \\
+\mathcal{A}(\rho, \psi) &= \frac{1}{2}\sum_{x \in \Gamma} \sum_{s \in S} w_s \big\langle \nabla_s\psi(x),\, \Omega_{x,s}(\nabla_s\psi(x)) \big\rangle_{\HS}, \\
 \mathcal{B}(\rho, \psi) &= -\frac{1}{2}\sum_{x, s} w_s \operatorname{Re}\big\langle \nabla_s\psi(x),\, \Omega_{x,s}\big(\nabla_s(\Delta_{G_S}\psi)(x)\big)\big\rangle_{\HS} \\
 &\quad + \frac{1}{4}\sum_{x, s} w_s \big\langle \nabla_s\psi(x),\, D\Omega(\rho_x, \rho_{x+s})\big[(\Delta_{G_S}\rho)_x,\, (\Delta_{G_S}\rho)_{x+s}\big](\nabla_s\psi(x))\big\rangle_{\HS}.
 \end{align*}
@@ -728,37 +727,47 @@ is an exact \textbf{bijection} $\sigma_s : S \xrightarrow{\sim} S$. Pairing each
     \[
     t \in R_s \iff t \notin \{s\}\cup T_s = \{-s\}\cup T_{-s} \iff -t \notin \{s\}\cup (-T_{-s}) = \{s\}\cup T_s \iff -t \in R_s.
     \]
-    Hence, summing over all $x \in \F_q^{2n}$ and $t \in R_s$, the shift $x \mapsto x + t$ pairs the $(x, x+s; t)$ contribution with the $(x+t, x+s+t; -t)$ contribution. Setting $U := \nabla_s\psi(x)$, $V := \nabla_s\psi(x+t)$, $\Omega_1 := \Omega_{x,s}$, and $\Omega_2 := \Omega_{x+t, s}$, applying \eqref{eq:lieb-tangent} to each parallel edge gives the paired lower bound
+    Hence, summing over all $x \in \Gamma$ and $t \in R_s$, the shift $x \mapsto x + t$ pairs the $(x, x+s; t)$ contribution with the $(x+t, x+s+t; -t)$ contribution. Setting $U := \nabla_s\psi(x)$, $V := \nabla_s\psi(x+t)$, $\Omega_1 := \Omega_{x,s}$, and $\Omega_2 := \Omega_{x+t, s}$ (note that $\Omega_1, \Omega_2$ are positive self-adjoint on $(M_m(\C), \langle\cdot,\cdot\rangle_{\HS})$, so $\operatorname{Re}\langle U, \Omega_j V\rangle_{\HS} = \operatorname{Re}\langle V, \Omega_j U\rangle_{\HS}$), applying \eqref{eq:lieb-tangent} to each parallel edge gives the paired lower bound (up to the outer factor $\frac{1}{2}$ shared with $\mathcal{A}$):
     \begin{align*}
-    &\langle U, \Omega_1(U - V)\rangle_{\HS} + \langle V, \Omega_2(V - U)\rangle_{\HS}
+    &\operatorname{Re}\langle U, \Omega_1(U - V)\rangle_{\HS} + \operatorname{Re}\langle V, \Omega_2(V - U)\rangle_{\HS}
      + \frac{1}{2}\langle U, (\Omega_2 - \Omega_1)U\rangle_{\HS} + \frac{1}{2}\langle V, (\Omega_1 - \Omega_2)V\rangle_{\HS} \\
     &\qquad = \frac{1}{2}\Big[\langle U - V, \Omega_1(U - V)\rangle_{\HS} + \langle U - V, \Omega_2(U - V)\rangle_{\HS}\Big] \;\ge\; 0
     \end{align*}
-    (exact Gram identity verified in Lean~4 Thm.~30 and Layer~2 SymPy).
+    (exact complex Hermitian Gram identity verified in Lean~4 Thm.~30 and Layer~2 SymPy).
 \end{enumerate}
-Summing over all $(x, s)$ yields $\mathcal{B}(\rho, \psi) \ge \left(2 + \frac{a_1(S)}{2}\right)\mathcal{A}(\rho, \psi)$ for every $m \ge 1$, proving \eqref{eq:lieb-bound} via \eqref{eq:cmlsi-from-kappa}.
+Multiplying each per-edge bound by the outer factor $\frac{1}{2}$ and summing over all $(x, s)$ yields $\mathcal{B}(\rho, \psi) \ge \left(2 + \frac{a_1(S)}{2}\right)\mathcal{A}(\rho, \psi)$ for every $m \ge 1$, proving \eqref{eq:lieb-bound} via \eqref{eq:cmlsi-from-kappa}.
 
 \medskip\noindent\textbf{Proof of (b).}
-When $q = 2$ and $a_1(S) = 0$, every $s \in S \subset \F_2^{2n}\setminus\{0\}$ is an involution ($-s = s$) and $T_s = \emptyset$, so $R_s = S \setminus \{s\}$ is identically negation-invariant ($-t = t$) and $\sigma_s = \id_S$ is a bijection. On each edge $(x, x+s)$ (which carries outer weight $w_s$), the reverse-edge jump $t = s$ contributes weight $w_s \cdot (2 w_s) = 2 w_s^2$ (using \eqref{eq:lieb-tangent} and \eqref{eq:swap-sym}), while every $t \in S \setminus \{s\}$ pairs $(x, x+s)$ with $(x+t, x+s+t)$ carrying positive prefactor $w_s w_t > 0$ times the nonnegative 4-cycle quadratic form above. Summing over all $(x, s)$ gives
+When $\Gamma = \F_2^{2n}$ and $a_1(S) = 0$, every $s \in S$ is an involution ($-s = s$) and $T_s = \emptyset$, so $R_s = S \setminus \{s\}$ is identically negation-invariant ($-t = t$) and $\sigma_s = \id_S$ is a bijection. In $\mathcal{B}(\rho, \psi)$, each edge $(x, x+s)$ carries outer weight $\frac{1}{2} w_s$ on the Dirichlet term and $\frac{1}{4} w_s$ on the Fr\'echet term, while each inner jump $t \in S$ in $\Delta_{G_S}$ carries weight $w_t$:
+\begin{itemize}[nosep]
+    \item The reverse-edge jump $t = s$ contributes $\frac{1}{2} w_s (2 w_s) \langle U, \Omega_{x,s} U\rangle_{\HS} + \frac{1}{4} w_s w_s Df_U[\rho_{x+s}-\rho_x, \rho_x-\rho_{x+s}] \ge (2 w_s) \cdot \frac{1}{2} w_s \langle U, \Omega_{x,s} U\rangle_{\HS}$ by \eqref{eq:lieb-tangent} and \eqref{eq:swap-sym}.
+    \item Each $t \in S \setminus \{s\}$ pairs $(x, x+s)$ with $(x+t, x+s+t)$ carrying common positive prefactor $\frac{1}{2} w_s w_t > 0$ times the nonnegative 4-cycle quadratic form above.
+\end{itemize}
+Summing over all $(x, s)$ yields
 \[
-\mathcal{B}(\rho, \psi) \;\ge\; \sum_{x \in \F_2^{2n}} \sum_{s \in S} (2 w_s)\, w_s \frac{1}{2}\langle \nabla_s\psi(x), \Omega_{x,s}\nabla_s\psi(x)\rangle_{\HS}
+\mathcal{B}(\rho, \psi) \;\ge\; \sum_{x \in \F_2^{2n}} \sum_{s \in S} (2 w_s)\cdot \frac{1}{2} w_s \langle \nabla_s\psi(x), \Omega_{x,s}\nabla_s\psi(x)\rangle_{\HS}
 \;\ge\; \Big(2\min_{s \in S} w_s\Big)\,\mathcal{A}(\rho, \psi),
 \]
 proving \eqref{eq:lieb-weighted}. (Note that the involution condition $2s = 0$ is necessary when $a_1(S) = 0$, as illustrated by the triangle-free odd cycle $C_5 = \Cay(\F_5, \{\pm 1\})$ where $\{s\} \ne \{-s\}$ and $\kappa_{\EM}(C_5) = 0$.)
 \end{proof}
 
 \begin{corollary}[Four Major Quantum Families]\label{cor:families}
-Condition \eqref{eq:bijection-cond} holds automatically in all four families below, yielding unconditional complete curvature and CMLSI bounds:
+Condition \eqref{eq:bijection-cond} holds in all four families below, yielding unconditional complete curvature and CMLSI bounds:
 \begin{enumerate}[label=(\roman*),nosep]
-    \item \textbf{Every $n$-qubit Pauli QMS ($q = 2$, arbitrary $S \subset \F_2^{2n}\setminus\{0\}$):} Since $-s = s$ for all $s \in \F_2^{2n}$, \eqref{eq:bijection-cond} holds identically for \emph{every} subset $S$, giving $\kappa_{\CM}^{\cb}(\mathcal{L}_S) \ge 2 + a_1(S)/2$ and $\alpha_{\CMLSI}(\mathcal{L}_S) \ge 4 + a_1(S)$.
-    \item \textbf{$d$-Dimensional Depolarizing QMS ($d = q^n$, $S = \F_q^{2n}\setminus\{0\}$, $a_1 = d^2 - 2$):} $\kappa_{\CM}^{\cb}(\mathcal{L}_{\dep, d}) \ge \frac{d^2}{2} + 1 = (\frac{1}{2} + \frac{1}{d^2})\lambda_1$ and $\alpha_{\CMLSI}(\mathcal{L}_{\dep, d}) \ge d^2 + 2$.
-    \item \textbf{Dimension-Free $1$-Local $n$-Qudit Pauli Noise ($S = \bigcup_{j=1}^n (\F_q^2\setminus\{0\})_j$, $a_1 = q^2 - 2$):} For \emph{every} $n \ge 1$ and prime power $q \ge 2$,
+    \item \textbf{Every $n$-qubit Pauli QMS ($\Gamma = \F_2^{2n}$, arbitrary $S \subset \F_2^{2n}\setminus\{0\}$):} Since $-s = s$ for all $s \in \F_2^{2n}$, \eqref{eq:bijection-cond} holds identically for \emph{every} subset $S$, giving $\kappa_{\CM}^{\cb}(\mathcal{L}_S) \ge 2 + a_1(S)/2$ and $\alpha_{\CMLSI}(\mathcal{L}_S) \ge 4 + a_1(S)$.
+    \item \textbf{$d$-Dimensional Depolarizing QMS ($\Gamma_d = \Z_d^2$, $d \ge 2$, $S = \Gamma_d\setminus\{0\}$, $a_1 = d^2 - 2$):} Since $\{s\} \cup T_s = S = \{-s\} \cup T_{-s}$, Theorem~\ref{thm:lieb-bochner}(a) lifts Mielke's classical complete-graph bound $\kappa_{\EM}(K_{d^2}) \ge \frac{d^2+2}{2}$ \cite{Mielke2013} to arbitrary matrix ancillas: $\kappa_{\CM}^{\cb}(\mathcal{L}_{\dep, d}) \ge \frac{d^2}{2} + 1 = (\frac{1}{2} + \frac{1}{d^2})\lambda_1$ and $\alpha_{\CMLSI}(\mathcal{L}_{\dep, d}) \ge d^2 + 2$.
+    \item \textbf{Dimension-Free Unit-Weight $1$-Local $n$-Qudit Depolarizing Noise ($\Gamma = \prod_{j=1}^n \Z_d^2$, $S = \bigcup_{j=1}^n (\Z_d^2\setminus\{0\})_j$, $a_1 = d^2 - 2$):} For \emph{every} $n \ge 1$ and integer $d \ge 2$,
     \[
-    \kappa_{\CM}^{\cb}(\mathcal{L}_{1\text{-loc}}^{(q, n)}) \;\ge\; \frac{q^2 + 2}{2}, \qquad
-    \alpha_{\CMLSI}(\mathcal{L}_{1\text{-loc}}^{(q, n)}) \;\ge\; q^2 + 2.
+    \kappa_{\CM}^{\cb}(\mathcal{L}_{1\text{-loc}}^{(d, n)}) \;\ge\; \frac{d^2 + 2}{2}, \qquad
+    \alpha_{\CMLSI}(\mathcal{L}_{1\text{-loc}}^{(d, n)}) \;\ge\; d^2 + 2.
     \]
-    For $n$-qubit $1$-local depolarizing noise ($q = 2$), combining with tensorization of Theorem~\ref{thm:dep-k4}(a) pins the complete curvature for \emph{every} $n \ge 1$ to the dimension-free interval $3 \le \kappa_{\CM}^{\cb}(\mathcal{L}_{1\text{-loc}}^{(2, n)}) \le \frac{10}{3}$ with $\alpha_{\CMLSI} \ge 6$.
-    \item \textbf{Symplectic $q$-Deformed Matrix-Space Pauli QMS (Solving Open Problem~3 of \cite{Eriksson2026QDeformed}):} Embedding the additive matrix spaces of bilinear forms $\Bil_q(m, r)$ ($S = \{\text{rank-}1\text{ matrices}\}$), alternating forms $\Alt_q(m)$ ($S = \{\text{rank-}2\text{ alternating}\}$), or Hermitian forms $\Her_{q^2}(m)$ ($S = \{\text{rank-}1\text{ Hermitian}\}$) into $\F_q^{2N}$ (for $2N \ge \dim_{\F_q} V$), membership of $t \pm s$ in $S$ for $t \ne \pm s$ is invariant under $s \mapsto -s$, so \eqref{eq:bijection-cond} holds identically. Thus Theorem~\ref{thm:lieb-bochner} yields $\kappa_{\CM}^{\cb}(\mathcal{L}_S) \ge 2 + a_1(S)/2$ and $\alpha_{\CMLSI}(\mathcal{L}_S) \ge 4 + a_1(S)$ for all three $q$-deformed quantum channel families (e.g.\ $\Bil_2(2,2)$: $|S|=9, a_1=4 \implies \kappa_{\CM}^{\cb} \ge 4, \alpha_{\CMLSI} \ge 8$; $\Alt_2(4)$: $|S|=35, a_1=18 \implies \kappa_{\CM}^{\cb} \ge 11, \alpha_{\CMLSI} \ge 22$).
+    Moreover, for every $n \ge 1$, evaluating $\mathcal{L}_{1\text{-loc}}^{(d, n)} \otimes \id_{M_2}$ on the product witness $\rho^{(n)} := \rho_{p,\varepsilon} \otimes I_d^{\otimes(n-1)}$ and $\psi^{(n)} := \psi \otimes I_d^{\otimes(n-1)}$ (which lies in the kernel of all site-$j$ generators for $j \ge 2$) reduces $\mathcal{B}/\mathcal{A}$ identically to the single-site quotient of Theorem~\ref{thm:dep-k4}(a), proving $\kappa_{\CM}^{\cb}(\mathcal{L}_{1\text{-loc}}^{(d, n)}) \le \kappa_{\CM}^{\cb}(\mathcal{L}_{\dep, d}) \le \frac{d^2(d+3)}{2(d+1)}$. In particular, for unit-weight $1$-local $n$-qubit depolarizing Pauli noise ($d = 2$), $3 \le \kappa_{\CM}^{\cb}(\mathcal{L}_{1\text{-loc}}^{(2, n)}) \le \frac{10}{3}$ and $\alpha_{\CMLSI} \ge 6$ for \emph{all} $n \ge 1$.
+    \item \textbf{Symplectic $q$-Deformed Matrix-Space Pauli QMS (Solving Open Problem~3 of \cite{Eriksson2026QDeformed}):} Embed the additive $\F_q$-vector spaces of bilinear forms $\Bil_q(m, r)$ ($S = \{\text{rank-}1\text{ matrices}\}$), alternating forms $\Alt_q(m)$ ($S = \{\text{rank-}2\text{ alternating}\}$), or Hermitian forms $\Her_{q^2}(m)$ ($S = \{\text{rank-}1\text{ Hermitian}\}$) into $\F_q^{2N}$ ($2N \ge \dim_{\F_q} V$). In all three families $S$ is $\F_q^\times$-invariant ($c S = S$ for all $c \in \F_q^\times$). To verify \eqref{eq:bijection-cond} for \emph{any} prime power $q \ge 2$ (odd or even), take $s, t \in S$ with $t \notin \{s, -s\}$:
+    \begin{itemize}[nosep]
+        \item \emph{Collinear case ($t = \alpha s$, $\alpha \in \F_q^\times \setminus \{\pm 1\}$):} Both $t - s = (\alpha - 1)s$ and $t + s = (\alpha + 1)s$ lie in $\F_q^\times S = S$.
+        \item \emph{Non-collinear case ($s, t$ linearly independent over $\F_q$):} In $\Bil_q(m, r)$, rank-1 matrices $s = u v^\top$ and $t = u' (v')^\top$ have $\operatorname{rank}(t \pm s) = 1 \iff (u \parallel u' \text{ or } v \parallel v')$, independent of sign. In $\Alt_q(m)$, rank-2 alternating matrices have $\operatorname{rank}(t \pm s) = 2 \iff$ their 2-dimensional support subspaces intersect nontrivially, independent of sign. In $\Her_{q^2}(m)$, $\F_q$-linearly independent rank-1 Hermitian matrices $a u u^*$ and $b v v^*$ satisfy $\operatorname{rank}(t \pm s) = 2$ for both signs (since $u \parallel v$ would force $t \in \F_q^\times s$), so only the collinear case occurs ($a_1 = q - 2$).
+    \end{itemize}
+    Hence $t - s \in S \iff t + s \in S$ for all $t \in S\setminus\{\pm s\}$, proving \eqref{eq:bijection-cond} identically. Theorem~\ref{thm:lieb-bochner}(a) thus yields $\kappa_{\CM}^{\cb}(\mathcal{L}_S) \ge 2 + a_1(S)/2$ and $\alpha_{\CMLSI}(\mathcal{L}_S) \ge 4 + a_1(S)$ across all three $q$-deformed quantum channel families (e.g.\ $\Bil_2(2,2)$: $|S|=9, a_1=4 \implies \kappa_{\CM}^{\cb} \ge 4, \alpha_{\CMLSI} \ge 8$; $\Alt_2(4)$: $|S|=35, a_1=18 \implies \kappa_{\CM}^{\cb} \ge 11, \alpha_{\CMLSI} \ge 22$).
 \end{enumerate}
 \end{corollary}
 
@@ -768,13 +777,13 @@ To guarantee full auditability without conflating formal proof with numerical ex
 
 {\sloppy
 \begin{itemize}[nosep]
-    \item \textbf{Layer 1 (Standalone Lean 4.36.0 Formalization):} The modules \path{lean/PauliWeylQuantumRicci.lean} and \path{lean/AuditAxioms.lean} compile cleanly under \texttt{lean -DwarningAsError=true} with zero Mathlib dependencies and zero \texttt{sorryAx}, \texttt{Lean.ofReduceBool}, or \texttt{Lean.trustCompiler} axioms, depending strictly on the standard Lean~4 core axioms \texttt{[propext, Classical.choice, Quot.sound]}. Its 32 theorems formally certify: the hyperbolic power-series positivity $9^k + 24k > 32k^2 + 1$ ($k \ge 3$) and Cusa--Huygens coefficient nonnegativity (Thms.~1--2); the complete 3D Bloch-ball 6-square SOS identity and convex combination (Thms.~3--9); the 1-qubit ancilla pencil determinant $-16 w_2^2 w_3^2$, factorization, and denominator-free strict drop witness (Thms.~10--16); the $d$-dimensional depolarizing bounds and asymptotic sandwich (Thms.~17--20); the $K_4$ SOS bound, active-region factorization, Bernstein quartic $Q(p,q) > 0$, rational quadruple chain $3 < \frac{10}{3} < \frac{58}{17} < 4$, and $\kappa_{\EM}(K_4) < 4$ witness (Thms.~21--29); and the non-commutative 4-cycle Gram identity and CMLSI bounds (Thms.~30--32).
+    \item \textbf{Layer 1 (Standalone Lean 4.36.0 Formalization):} The modules \path{lean/PauliWeylQuantumRicci.lean} and \path{lean/AuditAxioms.lean} compile cleanly under \texttt{lean -DwarningAsError=true} with zero Mathlib dependencies and zero \texttt{sorryAx}, \texttt{Lean.ofReduceBool}, or \texttt{Lean.trustCompiler} axioms, depending strictly on the standard Lean~4 core axioms \texttt{[propext, Classical.choice, Quot.sound]}. Its 32 theorems formally certify the substantive algebraic cores—hyperbolic series induction $9^k + 24k > 32k^2 + 1$ ($k \ge 3$), the complete 3D Bloch-ball 6-square SOS identity and nonnegativity (Thms.~3--9), the 1-qubit ancilla pencil determinant $-16 w_2^2 w_3^2$ and strict drop witness (Thms.~10--15), the $K_4$ SOS bound and Bernstein quartic $Q(p,q) > 0$ (Thms.~21--27), and the 4-cycle Gram identity (Thm.~30)—alongside short arithmetic corollaries closing the rational bounds.
     \item \textbf{Layer 2 (Zero-Float AST-Audited SymPy Suite):} The verifier \path{scripts/verify_pauli_weyl_ricci.py} (6/6 \texttt{pytest} passing, \texttt{ZERO\_FLOAT\_AST\_CLEAN} with $0$ float literals or floating-point imports) emits the deterministic certificate hash
     \[
     \text{\footnotesize\texttt{master\_sha256 = 29939da79e518bb47530e12d83b6e4f02059e72a483c61bc2423d7ab2238b3a0}}
     \]
-    and symbolically verifies Theorem~\ref{thm:transference} over $\Q[i, \omega]$ (1-qubit, 2-qubit, and 1-qutrit cyclotomic field $\Q(\omega)$ with $\omega^2+\omega+1=0$), the Bloch 6-square SOS and 1-qubit ancilla pencil, the unitary-basis twirling identity \eqref{eq:unitary-basis-id} for $d \in \{2, 3, 4\}$, the $K_4$ Laplacian matrix $M(x)$ and Bernstein quartic, and the exact $\sigma_s$ bijections across 7 finite phase-space families including $\Bil_2(2,2)$ and $\Alt_2(4)$.
-    \item \textbf{Layer 4 (Strictly Separated Exploratory Diagnostics):} The floating-point probe script \path{scripts/exploratory_pauli_ancilla_probes.py} (never imported by Layers~1--2) evaluates Daleckii--Krein derivatives on $\mathcal{L}_{\dep,2}\otimes\id_{M_2}$ (showing finite-$\varepsilon$ quotients $3.5548$ at $\varepsilon=10^{-4}$ down to $3.4528$ at $\varepsilon=10^{-16}$, already strictly below $\kappa_{\EM}(K_4)$ and converging at the expected $O(1/\ln(1/\varepsilon))$ rate toward $\frac{10}{3}$), estimates $\kappa_{\EM}(K_n)$ via symmetric generalized eigenvalues (\texttt{scipy.linalg.eigh}) and Nelder--Mead multi-start search (40 random restarts, \texttt{seed=42}, yielding $\kappa_{\EM}(K_4) \approx 3.746457$ and $\kappa_{\EM}(K_9) \approx 7.730022$), and checks Lieb's concavity inequality on 50 random $3\times 3$ positive-definite pairs (\texttt{seed=7}, minimum gap $+2.493$).
+    and symbolically verifies Theorem~\ref{thm:transference} over $\Q[i, \omega]$ (including the exact two-point $\Omega$ unitary-cancellation identity \eqref{eq:two-point-cancel} and 1-qubit, 2-qubit, and 1-qutrit cyclotomic intertwinings), the Bloch 6-square SOS and 1-qubit ancilla pencil, the unitary-basis twirling identity \eqref{eq:unitary-basis-id} for $d \in \{2, 3, 4\}$, the $K_4$ Laplacian matrix $M(x)$ and Bernstein quartic, the complex Hermitian 4-cycle Gram identity, and the exact $\sigma_s$ bijections across 7 finite phase-space families including $\Bil_2(2,2)$ and $\Alt_2(4)$.
+    \item \textbf{Layer 4 (Strictly Separated Exploratory Diagnostics):} The floating-point probe script \path{scripts/exploratory_pauli_ancilla_probes.py} (never imported by Layers~1--2) evaluates Daleckii--Krein derivatives on $\mathcal{L}_{\dep,2}\otimes\id_{M_2}$ along the iterated regime $\varepsilon \ll 1 - p \ll 1$: finite-$\varepsilon$ quotients drop from $3.5548$ ($p=0.9, \varepsilon=10^{-4}$, where the $\varepsilon\to 0^+$ limit at fixed $p$ is $3.4286$) to $3.4528$ ($p=0.9999, \varepsilon=10^{-16}$, where the fixed-$p$ limit is $3.3334$ and the residual reflects the slow $\ln(2(1-p)/\varepsilon)$ logarithm at $\varepsilon = 10^{-16}$), already strictly below $\kappa_{\EM}(K_4)$ at moderate $\varepsilon = 10^{-4}$. It also estimates $\kappa_{\EM}(K_n)$ via symmetric generalized eigenvalues (\texttt{scipy.linalg.eigh}) and Nelder--Mead multi-start search (40 random restarts, \texttt{seed=42}, yielding $\kappa_{\EM}(K_4) \approx 3.746457$ and $\kappa_{\EM}(K_9) \approx 7.730022$), and checks Lieb's concavity inequality on 50 random $3\times 3$ positive-definite pairs (\texttt{seed=7}, minimum gap $+2.493$).
 \end{itemize}
 }
 
@@ -798,7 +807,17 @@ Theorem~\ref{thm:1q-dichotomy} proves that for 1-qubit Pauli semigroups, ancilla
 Theorem~\ref{thm:transference} relies on the projective abelianness of $\F_q^{2n}$ to intertwine $\mathcal{L}_S$ with a classical Cayley graph. For genuinely non-abelian finite groups such as $\mathrm{SL}_n(\F_q)$ generated by transvections (whose Schreier action on $q$-Johnson graphs $J_q(n,k)$ was studied classically in \cite{Eriksson2026QDeformed}), can Lieb's operator concavity yield dimension-free complete Carlen--Maas curvature bounds for left-regular group QMS without classical dual transference?
 \end{openproblem}
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{13}
+
+\bibitem{BardetEtAl2021}
+I.~Bardet, M.~Junge, N.~LaRacuente, C.~Rouz\'e, and D.~Stilck Fran\c{c}a,
+\emph{Group transference techniques for the estimation of the decoherence times and capacities of quantum Markov semigroups},
+IEEE Transactions on Information Theory \textbf{67} (2021), no.~5, 2878--2909.
+
+\bibitem{BrannanGaoJunge2022}
+M.~Brannan, L.~Gao, and M.~Junge,
+\emph{Complete logarithmic Sobolev inequalities via Ricci curvature bounded below},
+Advances in Mathematics \textbf{394} (2022), 108129.
 
 \bibitem{CarlenMaas2017}
 E.~A. Carlen and J.~Maas,
@@ -824,6 +843,11 @@ Archive for Rational Mechanics and Analysis \textbf{206} (2012), 997--1038.
 L.~Eriksson,
 \emph{Exact Bakry--\'Emery and Lin--Lu--Yau Curvatures, Erbar--Maas Entropic Lower Bounds, and the Lichnerowicz Chasm Across All Five $q$-Deformed Classical Association Schemes},
 AIRR.SCIENCE Preprint \texttt{ARR-2026-2FM5E5PEK29KRRG5} (2026).
+
+\bibitem{GaoJungeLaRacuente2020}
+L.~Gao, M.~Junge, and N.~LaRacuente,
+\emph{Relative entropy for von Neumann subalgebras},
+Communications in Mathematical Physics \textbf{375} (2020), 1787--1825.
 
 \bibitem{GaoRouze2022}
 L.~Gao and C.~Rouz\'e,
